@@ -126,8 +126,8 @@ footer p{margin:0;color:#c9d0e6}
   .top nav{display:none}
   .top{gap:1rem}
   .hero picture img{height:auto;aspect-ratio:12/10;object-position:center}
-  .hero .card{position:relative;left:auto;top:auto;translate:none;width:auto;margin:-2.2rem 1rem 0;padding:1.5rem 1.35rem 1.6rem;border-radius:24px}
-  .hero h1 img{width:104%;margin:-3.4rem -2% .7rem}
+  .hero .card{position:relative;left:auto;top:auto;translate:none;width:auto;margin:-.6rem 1rem 0;padding:1.5rem 1.35rem 1.6rem;border-radius:24px}
+  .hero h1 img{width:104%;margin:-2.3rem -2% .7rem}
   .lead{font-size:1.12rem}
   .pair{grid-template-columns:1fr}
   .peek img:nth-child(n+2):nth-child(-n+5),.peek img:nth-child(8){display:none}
@@ -146,3 +146,12 @@ main .steps>li::before{content:none}
 .steps p{margin:0}
 .steps .act{margin-top:1.1rem}
 .later{padding:.8rem 1.4rem;border-radius:999px;background:var(--sand);color:var(--soft)}
+.legal{--head:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:52rem;padding-block:clamp(1.5rem,4vw,3rem) clamp(3rem,6vw,5rem);line-height:1.65}
+.legal h1{font-size:clamp(1.7rem,1.3rem + 1.8vw,2.6rem);line-height:1.2;margin:0 0 .3em}
+.legal h2{font-size:clamp(1.35rem,1.2rem + .7vw,1.7rem);margin:2.4em 0 .4em}
+.legal h3{font-size:1.1rem;margin:1.6em 0 .3em}
+.legal p,.legal ul{margin:.5em 0}
+.legal ul{padding-left:1.3em}
+.legal li{margin:.35em 0}
+.legal .date{opacity:.8}
+.legal .others{margin-top:3em;padding-top:1.4em;border-top:2px solid var(--sand);line-height:2.1}
