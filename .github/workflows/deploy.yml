@@ -30,9 +30,10 @@ jobs:
         env:
           # Change this one value when the site moves to its own domain, e.g. https://yildizdigital.com
           SITE_URL: https://yildizdigital.github.io
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+          include-hidden-files: true
 
   deploy:
     needs: build

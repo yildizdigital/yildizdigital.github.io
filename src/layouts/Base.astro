@@ -4,7 +4,7 @@ import { LANGS, ROUTES, t, href } from "../lib/i18n.js";
 import { content } from "../lib/content.js";
 import Icon from "../components/Icon.astro";
 
-const { lang, title, description, alternates, image, jsonld, current } = Astro.props;
+const { lang, title, description, alternates, image, jsonld, current, noindex = false } = Astro.props;
 const w = t(lang);
 const site = content.site;
 const abs = (path) => new URL(path, Astro.site).href;
@@ -23,8 +23,8 @@ const firstGame = content.games[0];
 <title>{title}</title>
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
-{LANGS.filter((l) => alternates[l]).map((l) => <link rel="alternate" hreflang={l} href={abs(alternates[l])}>)}
-{alternates.en && <link rel="alternate" hreflang="x-default" href={abs(alternates.en)}>}
+{!noindex && LANGS.filter((l) => alternates[l]).map((l) => <link rel="alternate" hreflang={l} href={abs(alternates[l])}>)}
+{!noindex && alternates.en && <link rel="alternate" hreflang="x-default" href={abs(alternates.en)}>}
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:site_name" content={site.name}>
@@ -34,9 +34,11 @@ const firstGame = content.games[0];
 <meta property="og:url" content={canonical}>
 <meta property="og:image" content={shareImage}>
 <meta property="og:image:alt" content={title}>
+{!image && <><meta property="og:image:width" content="1200"><meta property="og:image:height" content="464"></>}
 <meta property="og:locale" content={lang === "tr" ? "tr_TR" : "en_US"}>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#17213F">
+{noindex && <meta name="robots" content="noindex">}
 <link rel="preload" href="/assets/fonts/poppins.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/brand.css">
 {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
@@ -60,7 +62,7 @@ const firstGame = content.games[0];
     <details class="nav">
       <summary aria-label={w.menu}><span class="open"><Icon name="menu" /></span><span class="shut"><Icon name="close" /></span></summary>
       <div class="sheet">
-        <nav aria-label={w.menu}>
+        <nav aria-label={w.mobileMenu}>
           {menu.map(([key]) => (
             <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>
               <span class="ico"><Icon name={key} /></span>

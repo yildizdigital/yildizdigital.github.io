@@ -35,6 +35,7 @@ export const WORDS = {
       press: "Press kit",
     },
     langPick: "Language",
+    mobileMenu: "Site menu",
     navHint: {
       games: "Games we make", apps: "Our mobile apps", videos: "Trailers, films and animation",
       social: "Our official accounts", projects: "Everything we have made", about: "Who we are and what we believe",
@@ -82,6 +83,7 @@ export const WORDS = {
       press: "Basın kiti",
     },
     langPick: "Dil",
+    mobileMenu: "Site menüsü",
     navHint: {
       games: "Geliştirdiğimiz oyunlar", apps: "Mobil uygulamalarımız", videos: "Tanıtım filmleri ve animasyonlar",
       social: "Resmî hesaplarımız", projects: "Ürettiğimiz her şey", about: "Biz kimiz, neye inanıyoruz",

@@ -1,0 +1,20 @@
+---
+// Page shown for any address that does not exist. Written in both languages.
+import Base from "../layouts/Base.astro";
+---
+<Base lang="en" title="Page not found | Yildiz Digital" description="This page does not exist." alternates={{ en: "/404.html" }} noindex current="">
+  <section class="band lost">
+    <div class="wrap lost-in">
+      <img src="/assets/catmouse/cats/orange.webp" width="200" height="200" alt="">
+      <div>
+        <h1>This page slipped away like a mouse.</h1>
+        <p class="lead" lang="tr">Bu sayfa bir fare gibi kaçmış.</p>
+        <p class="act">
+          <a class="button" href="/">Home page</a>
+          <a class="button ghost" href="/tr/" lang="tr">Ana sayfa</a>
+          <a class="button ghost" href="/catmouse/">CatMouse</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</Base>
