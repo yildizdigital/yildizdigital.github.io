@@ -3,7 +3,6 @@ import Base from "../layouts/Base.astro";
 import GameCard from "../components/GameCard.astro";
 import VideoCard from "../components/VideoCard.astro";
 import SocialCard from "../components/SocialCard.astro";
-import Icon from "../components/Icon.astro";
 import { t, href, ROUTES } from "../lib/i18n.js";
 import { content } from "../lib/content.js";
 
@@ -14,10 +13,9 @@ const hero = content.games[0];
 const L = {
   en: {
     title: "Yildiz Digital | Games, apps and animation",
-    description: "Yildiz Digital is an independent digital studio from Türkiye. We make mobile games, apps, videos and animation. Our first game, CatMouse, is coming soon to Google Play.",
-    badge: "Independent digital studio from Türkiye",
+    description: "Yildiz Digital is a digital studio from Türkiye. We make mobile games, apps, videos and animation. Our first game, CatMouse, is coming soon to Google Play.",
     h1: "We make games, apps and animated stories.",
-    lead: "Every game, film and project on this site is made and published by Yildiz Digital.",
+    lead: "Yildiz Digital is a digital studio from Türkiye. Every game, film and project on this site is made and published by us.",
     seeGames: "See our games",
     contact: "Work with us",
     areasTitle: "What we make",
@@ -35,10 +33,9 @@ const L = {
   },
   tr: {
     title: "Yildiz Digital | Oyunlar, uygulamalar ve animasyon",
-    description: "Yildiz Digital, Türkiye'den bağımsız bir dijital stüdyo. Mobil oyunlar, uygulamalar, videolar ve animasyonlar üretiyoruz. İlk oyunumuz CatMouse yakında Google Play'de.",
-    badge: "Türkiye'den bağımsız dijital stüdyo",
+    description: "Yildiz Digital, Türkiye'den bir dijital stüdyo. Mobil oyunlar, uygulamalar, videolar ve animasyonlar üretiyoruz. İlk oyunumuz CatMouse yakında Google Play'de.",
     h1: "Oyunlar, uygulamalar ve animasyonlu hikâyeler üretiyoruz.",
-    lead: "Bu sitedeki her oyun, film ve proje Yildiz Digital tarafından üretildi ve yayınlandı.",
+    lead: "Yildiz Digital, Türkiye'den bir dijital stüdyo. Bu sitedeki her oyun, film ve proje bizim tarafımızdan üretildi ve yayınlandı.",
     seeGames: "Oyunlarımızı gör",
     contact: "Bizimle çalış",
     areasTitle: "Neler üretiyoruz",
@@ -91,7 +88,6 @@ const videos = content.videos.filter((v) => v.kind === "trailer").slice(0, 2);
     </svg>
     <div class="wrap hero-in">
       <div class="hero-text">
-        <p class="pill"><Icon name="about" size={16} />{L.badge}</p>
         <h1>{L.h1}</h1>
         <p class="lead">{L.lead}</p>
         <p class="act">
