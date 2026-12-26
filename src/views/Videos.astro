@@ -16,14 +16,16 @@ const alternates = { en: ROUTES.videos.en, tr: ROUTES.videos.tr };
 ---
 <Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="videos">
   <PageHead title={L.h1} lead={L.lead} />
-  {kinds.map((k) => (
-    <section class="band">
-      <div class="wrap">
-        <h2>{w.videoKind[k]}</h2>
-        <div class:list={["grid", k === "short" ? "four" : "two"]}>
-          {content.videos.filter((v) => v.kind === k).map((v) => <VideoCard video={v} lang={lang} />)}
+  <section class="band">
+    <div class="wrap">
+      {kinds.map((k) => (
+        <div class="kind-group">
+          <h2>{w.videoKind[k]}</h2>
+          <div class="grid two">
+            {content.videos.filter((v) => v.kind === k).map((v) => <VideoCard video={v} lang={lang} />)}
+          </div>
         </div>
-      </div>
-    </section>
-  ))}
+      ))}
+    </div>
+  </section>
 </Base>

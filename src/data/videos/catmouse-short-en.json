@@ -6,7 +6,10 @@
   "project": "catmouse",
   "language": "en",
   "date": "2026-12",
-  "poster": "/assets/catmouse/hero-m-720.webp",
-  "posterSmall": "/assets/catmouse/hero-m-720.webp",
-  "title": { "en": "CatMouse short film (English)", "tr": "CatMouse kısa film (İngilizce)" }
+  "poster": "/assets/catmouse/en/1-1280.webp",
+  "posterSmall": "/assets/catmouse/en/1-640.webp",
+  "title": {
+    "en": "CatMouse short film (English)",
+    "tr": "CatMouse kısa film (İngilizce)"
+  }
 }
