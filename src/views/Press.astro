@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
+import VideoCard from "../components/VideoCard.astro";
 import { ROUTES } from "../lib/i18n.js";
 import { content } from "../lib/content.js";
 
@@ -26,6 +27,17 @@ const L = {
     useTitle: "Using these files",
     use: "You may use these files to write about, review or share Yildiz Digital and our games. Please do not change the logos, and do not use them to suggest that we endorse another product.",
     ask: "Need something else? Write to",
+    sheetTitle: "CatMouse fact sheet",
+    sheet: { title: "Title", developer: "Developer and publisher", platforms: "Platform", release: "Release", price: "Price", genre: "Genre", players: "Players", languages: "Languages", age: "Age rating", engine: "Engine" },
+    selfPub: "Yildiz Digital (self-published)",
+    shortTitle: "Short description",
+    longTitle: "Long description",
+    trailersTitle: "Videos",
+    brandTitle: "Brand colours and type",
+    colours: [["Night blue", "#17213F"], ["Star yellow", "#FFC23C"], ["Deep star", "#F0A000"], ["White", "#FFFFFF"]],
+    font: "Headings: Poppins Bold (SIL Open Font License). The brand name is written Yildiz Digital.",
+    copyLine: "Copyright line: © 2026 Yildiz Digital. All rights reserved.",
+    shotNote: "8 screenshots, 1280 × 720, in English. Each language page of CatMouse uses screenshots in its own language.",
   },
   tr: {
     title: "Basın kiti | Yildiz Digital",
@@ -45,13 +57,25 @@ const L = {
     useTitle: "Dosyaların kullanımı",
     use: "Bu dosyaları Yildiz Digital ve oyunlarımız hakkında yazmak, inceleme yapmak veya paylaşmak için kullanabilirsin. Lütfen logoları değiştirme ve başka bir ürünü desteklediğimiz izlenimi verecek şekilde kullanma.",
     ask: "Başka bir şeye mi ihtiyacın var? Yaz:",
+    sheetTitle: "CatMouse bilgi kartı",
+    sheet: { title: "Ad", developer: "Geliştirici ve yayıncı", platforms: "Platform", release: "Çıkış", price: "Fiyat", genre: "Tür", players: "Oyuncu", languages: "Diller", age: "Yaş sınırı", engine: "Oyun motoru" },
+    selfPub: "Yildiz Digital (kendi yayını)",
+    shortTitle: "Kısa tanıtım",
+    longTitle: "Uzun tanıtım",
+    trailersTitle: "Videolar",
+    brandTitle: "Marka renkleri ve yazı tipi",
+    colours: [["Gece mavisi", "#17213F"], ["Yıldız sarısı", "#FFC23C"], ["Koyu yıldız", "#F0A000"], ["Beyaz", "#FFFFFF"]],
+    font: "Başlıklar: Poppins Bold (SIL Open Font License). Marka adı Yildiz Digital olarak yazılır.",
+    copyLine: "Telif satırı: © 2026 Yildiz Digital. Tüm hakları saklıdır.",
+    shotNote: "8 ekran görüntüsü, 1280 × 720, Türkçe. CatMouse'un her dil sayfası kendi dilindeki ekran görüntülerini kullanır.",
   },
 }[lang];
-const shotLang = lang;
-const shots = [1, 2, 3, 4].map((n) => `/assets/catmouse/${shotLang}/${n}-1280.webp`);
+const shots = (game?.screenshots ?? []).map((n) => `${game.shotFolder[lang]}${n}-1280.webp`);
+const trailers = content.videos.filter((v) => v.project === game?.slug);
+
 const alternates = { en: ROUTES.press.en, tr: ROUTES.press.tr };
 ---
-<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="contact">
+<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="press">
   <PageHead title={L.h1} lead={L.lead} />
   <section class="band">
     <div class="wrap split">
@@ -73,6 +97,31 @@ const alternates = { en: ROUTES.press.en, tr: ROUTES.press.tr };
   </section>
   {game && (
     <section class="band soft">
+      <div class="wrap split">
+        <div class="prose">
+          <h2>{L.sheetTitle}</h2>
+          <h3>{L.shortTitle}</h3>
+          <p>{game.summary[lang]}</p>
+          <h3>{L.longTitle}</h3>
+          {game.press.long[lang].split("\n\n").map((p) => <p>{p}</p>)}
+        </div>
+        <aside class="facts-box">
+          <dl>
+            <dt>{L.sheet.title}</dt><dd>{game.name}</dd>
+            <dt>{L.sheet.developer}</dt><dd>{L.selfPub}</dd>
+            <dt>{L.sheet.platforms}</dt><dd>{game.platforms.join(", ")}</dd>
+            <dt>{L.sheet.release}</dt><dd>{game.press.release[lang]}</dd>
+            <dt>{L.sheet.price}</dt><dd>{game.press.price[lang]}</dd>
+            <dt>{L.sheet.genre}</dt><dd>{game.press.genre[lang]}</dd>
+            <dt>{L.sheet.players}</dt><dd>{game.press.players[lang]}</dd>
+            <dt>{L.sheet.languages}</dt><dd>11</dd>
+            <dt>{L.sheet.age}</dt><dd>{game.press.age[lang]}</dd>
+            <dt>{L.sheet.engine}</dt><dd>{game.press.engine}</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+    <section class="band">
       <div class="wrap">
         <h2>{L.gameTitle}</h2>
         <div class="grid two">
@@ -80,9 +129,26 @@ const alternates = { en: ROUTES.press.en, tr: ROUTES.press.tr };
           <figure class="tile cream"><img src="/assets/catmouse/logo.webp" width="900" height="158" alt="CatMouse logo" loading="lazy"><figcaption>{L.gameLogo} · <a href="/assets/catmouse/logo.webp">{L.open}</a></figcaption></figure>
         </div>
         <h3>{L.shots}</h3>
+        <p class="note">{L.shotNote}</p>
         <div class="grid four">
-          {shots.map((s, i) => <a class="shot" href={s}><img src={s.replace("-1280", "-640")} alt={`CatMouse ${i + 1}`} loading="lazy"></a>)}
+          {shots.map((s, i) => <a class="shot" href={s}><img src={s.replace("-1280", "-640")} width="640" height="360" alt={`CatMouse ${i + 1}`} loading="lazy"></a>)}
         </div>
+        {trailers.length > 0 && (
+          <>
+            <h3>{L.trailersTitle}</h3>
+            <div class="grid two">{trailers.map((v) => <VideoCard video={v} lang={lang} />)}</div>
+          </>
+        )}
+      </div>
+    </section>
+    <section class="band soft">
+      <div class="wrap">
+        <h2>{L.brandTitle}</h2>
+        <ul class="swatches">
+          {L.colours.map(([name, hex]) => <li><span style={`background:${hex}`}></span><b>{name}</b> {hex}</li>)}
+        </ul>
+        <p>{L.font}</p>
+        <p class="note">{L.copyLine}</p>
       </div>
     </section>
   )}

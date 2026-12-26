@@ -2,7 +2,7 @@
 // One game or app: picture, status, facts and where to get it.
 import { t } from "../lib/i18n.js";
 import { pageOf } from "../lib/content.js";
-const { item, lang, big = false } = Astro.props;
+const { item, lang, big = false, extras = false } = Astro.props;
 const w = t(lang);
 const page = pageOf(item, lang);
 ---
@@ -19,10 +19,26 @@ const page = pageOf(item, lang);
     <ul class="facts">{item.facts[lang].map((f) => <li>{f}</li>)}</ul>
     <p class="act">
       <a class="button" href={page}>{w.visitPage(item.shortName)}</a>
-      {item.status === "live" && item.store?.googlePlay
-        ? <a class="button ghost" href={item.store.googlePlay}>{w.getPlay}</a>
-        : <span class="note">{item.platforms?.join(", ")} · {w.comingPlay}</span>}
+      {item.status === "live" && item.store?.googlePlay && <a class="button ghost" href={item.store.googlePlay}>{w.getPlay}</a>}
+      {item.status === "testing" && item.testPage && <a class="button ghost" href={item.testPage[lang]}>{w.joinTest}</a>}
     </p>
+    {item.status !== "live" && <p class="note">{item.platforms?.join(", ")} · {w.comingPlay}</p>}
     <p class="madeby">{w.madeBy}</p>
   </div>
+  {extras && item.screenshots && (
+    <div class="game-extra">
+      <h4>{w.shotsTitle}</h4>
+      <div class="shots">
+        {item.screenshots.slice(0, 4).map((n) => (
+          <a href={`${item.shotFolder[lang]}${n}-1280.webp`}><img src={`${item.shotFolder[lang]}${n}-640.webp`} width="640" height="360" alt={`${item.shortName} ${n}`} loading="lazy"></a>
+        ))}
+      </div>
+      {item.cats && (
+        <>
+          <h4>{w.castTitle(item.cats.length)}</h4>
+          <ul class="cats">{item.cats.map((c) => <li><img src={`/assets/catmouse/cats/${c}.webp`} width="280" height="280" alt="" loading="lazy"></li>)}</ul>
+        </>
+      )}
+    </div>
+  )}
 </article>

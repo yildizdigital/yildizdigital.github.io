@@ -1,0 +1,11 @@
+{
+  "id": "cat-video-channel",
+  "order": 2,
+  "status": "development",
+  "image": "/assets/catmouse/cats/sarman.webp",
+  "title": { "en": "A cat video channel", "tr": "Kedi video kanalı" },
+  "text": {
+    "en": "Short, wordless cat stories on a new channel of their own, made with our characters.",
+    "tr": "Karakterlerimizle hazırlanan kısa ve sözsüz kedi hikâyeleri, kendi kanalında yakında."
+  }
+}

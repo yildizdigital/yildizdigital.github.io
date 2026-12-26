@@ -6,9 +6,16 @@
   "name": "CatMouse: Cat & Mouse Chase",
   "shortName": "CatMouse",
   "year": "2026",
-  "platforms": ["Android"],
-  "page": { "en": "/catmouse/", "tr": "/catmouse/tr/" },
-  "store": { "googlePlay": "https://play.google.com/store/apps/details?id=com.yildizdigital.catmouse" },
+  "platforms": [
+    "Android"
+  ],
+  "page": {
+    "en": "/catmouse/",
+    "tr": "/catmouse/tr/"
+  },
+  "store": {
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.yildizdigital.catmouse"
+  },
   "image": "/assets/catmouse/hero-1400.webp",
   "imageSmall": "/assets/catmouse/hero-720.webp",
   "imageWidth": 1400,
@@ -20,11 +27,84 @@
     "tr": "Tombul turuncu bir kedi, kurnaz fareler ve burnu iyi koku alan bir köpek. Beş dünyada kovala, saklan ve küçük bulmacaları çöz."
   },
   "facts": {
-    "en": ["5 worlds", "50 levels", "10 cats to raise", "11 languages"],
-    "tr": ["5 dünya", "50 bölüm", "Büyütülecek 10 kedi", "11 dil"]
+    "en": [
+      "5 worlds",
+      "50 levels",
+      "10 cats to raise",
+      "11 languages"
+    ],
+    "tr": [
+      "5 dünya",
+      "50 bölüm",
+      "Büyütülecek 10 kedi",
+      "11 dil"
+    ]
   },
   "legal": {
-    "privacy": { "en": "/catmouse/privacy.html#en", "tr": "/catmouse/privacy.html#tr" },
-    "terms": { "en": "/catmouse/terms.html#en", "tr": "/catmouse/terms.html#tr" }
+    "privacy": {
+      "en": "/catmouse/privacy.html#en",
+      "tr": "/catmouse/privacy.html#tr"
+    },
+    "terms": {
+      "en": "/catmouse/terms.html#en",
+      "tr": "/catmouse/terms.html#tr"
+    }
+  },
+  "testPage": {
+    "en": "/catmouse/test/en.html",
+    "tr": "/catmouse/test/"
+  },
+  "screenshots": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "shotFolder": {
+    "en": "/assets/catmouse/en/",
+    "tr": "/assets/catmouse/tr/"
+  },
+  "cats": [
+    "orange",
+    "black",
+    "grey",
+    "tabby",
+    "sarman",
+    "snow",
+    "sphynx",
+    "van",
+    "golden",
+    "robot"
+  ],
+  "press": {
+    "genre": {
+      "en": "Cat and mouse chase, light puzzles",
+      "tr": "Kedi fare kovalamaca, hafif bulmacalar"
+    },
+    "price": {
+      "en": "Free, with optional in-app purchases",
+      "tr": "Ücretsiz, isteğe bağlı uygulama içi satın almalar"
+    },
+    "players": {
+      "en": "Single player, plays offline",
+      "tr": "Tek oyunculu, internetsiz oynanır"
+    },
+    "age": {
+      "en": "13+",
+      "tr": "13+"
+    },
+    "engine": "Unity",
+    "release": {
+      "en": "Coming soon (in closed testing)",
+      "tr": "Yakında (kapalı testte)"
+    },
+    "long": {
+      "en": "CatMouse is a cat and mouse chase for Android. You play a chubby orange cat who pounces on sneaky mice, builds combos and collects coins, while a dog with a very good nose patrols the level. Hide in bushes, sneak past danger and solve small puzzles with keys, gates and crates.\n\nAcross 5 worlds and 50 levels you raise a family of 10 cats, dress them in hats, glasses and costumes, take photos in the photo studio and play eight cat mini-games. Daily and weekly goals give a fresh reason to come back. Levels can be played offline, and the game is available in 11 languages.",
+      "tr": "CatMouse, Android için bir kedi fare kovalamaca oyunudur. Kurnaz farelerin üzerine atlayan, kombo yapan ve jeton toplayan tombul turuncu bir kediyi yönetirsin; bu sırada burnu iyi koku alan bir köpek bölümü dolaşır. Çalılara saklan, tehlikenin yanından sessizce geç; anahtar, kapı ve kasalarla küçük bulmacaları çöz.\n\n5 dünya ve 50 bölüm boyunca 10 kediden oluşan bir aile büyütür, onlara şapka, gözlük ve kostüm giydirir, fotoğraf stüdyosunda fotoğraf çeker ve sekiz kedi mini oyunu oynarsın. Günlük ve haftalık görevler her gün dönmek için yeni bir sebep verir. Bölümler internetsiz oynanabilir ve oyun 11 dilde sunulur."
+    }
   }
 }

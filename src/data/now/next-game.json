@@ -1,0 +1,11 @@
+{
+  "id": "next-game",
+  "order": 3,
+  "status": "planned",
+  "image": "/assets/catmouse/cats/snow.webp",
+  "title": { "en": "Our next game", "tr": "Sıradaki oyunumuz" },
+  "text": {
+    "en": "A relaxing cat-themed puzzle game is in planning. We will announce it here.",
+    "tr": "Kedi temalı, rahatlatıcı bir bulmaca oyunu planlıyoruz. Duyurusunu burada yapacağız."
+  }
+}

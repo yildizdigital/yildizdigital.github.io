@@ -1,0 +1,12 @@
+{
+  "id": "catmouse-launch",
+  "order": 1,
+  "status": "testing",
+  "link": { "en": "/catmouse/", "tr": "/catmouse/tr/" },
+  "image": "/assets/catmouse/icon-192.webp",
+  "title": { "en": "CatMouse 1.0", "tr": "CatMouse 1.0" },
+  "text": {
+    "en": "Our first game is in closed testing. When testing ends it opens to everyone on Google Play.",
+    "tr": "İlk oyunumuz kapalı testte. Testler bitince Google Play'de herkese açılacak."
+  }
+}

@@ -22,6 +22,7 @@ CatMouse sayfaları (`public/catmouse/`) ve yasal metinler elle yazılmış eski
 - **Sosyal hesap:** `src/data/social/` içine dosya ekle. `"active": true` olunca sitede görünür. Purrtakal hesapları hazır ama `false`; hesaplar açılınca `true` yapılır.
 - **Oyun veya uygulama:** `src/data/games/` veya `src/data/apps/` içine dosya ekle. Kendi sayfası yoksa `description` yazılır, site `/<kısa-ad>/` ve `/<kısa-ad>/tr/` sayfalarını kendisi üretir. İlk uygulama eklenince Uygulamalar menüsü kendiliğinden açılır.
 - **Proje:** `src/data/projects/` içine dosya ekle.
+- **Şu an üzerinde çalıştıklarımız:** ana sayfadaki bu bölüm `src/data/now/` dosyalarından gelir. Biten bir işin dosyası silinir ya da durumu değiştirilir.
 
 Eksik bilgi olan bir kayıt sitenin üretilmesini durdurur ve hangi dosyada neyin eksik olduğunu yazar.
 

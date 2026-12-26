@@ -12,6 +12,7 @@ const apps = load(import.meta.glob("../data/apps/*.json", { eager: true }));
 const videos = load(import.meta.glob("../data/videos/*.json", { eager: true }));
 const social = load(import.meta.glob("../data/social/*.json", { eager: true }));
 const projects = load(import.meta.glob("../data/projects/*.json", { eager: true }));
+const now = load(import.meta.glob("../data/now/*.json", { eager: true }));
 
 const STATUSES = ["live", "testing", "development", "planned"];
 const VIDEO_KINDS = ["trailer", "short", "animation", "film"];
@@ -58,6 +59,13 @@ for (const p of projects) {
   need(p, "summary", inEveryLang);
   need(p, "image", localPath);
 }
+for (const n of now) {
+  need(n, "id");
+  need(n, "status", (v) => STATUSES.includes(v));
+  need(n, "title", inEveryLang);
+  need(n, "text", inEveryLang);
+  need(n, "image", localPath);
+}
 if (problems.length) {
   throw new Error(`The site was not built. Fix these entries first:\n- ${problems.join("\n- ")}`);
 }
@@ -77,6 +85,7 @@ export const content = {
   videos: videos.sort(byOrder),
   social: social.filter((s) => s.active).sort(byOrder),
   projects: projects.sort(byOrder),
+  now: now.sort(byOrder),
 };
 
 // Everything we have made, newest first, for the Projects page.

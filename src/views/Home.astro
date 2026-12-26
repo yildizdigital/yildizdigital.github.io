@@ -102,7 +102,27 @@ const videos = content.videos.filter((v) => v.kind === "trailer").slice(0, 2);
     </div>
   </section>
 
-  <section class="band">
+  {content.now.length > 0 && (
+    <section class="band">
+      <div class="wrap">
+        <h2>{w.nowTitle}</h2>
+        <ol class="now">
+          {content.now.map((n) => (
+            <li>
+              <img src={n.image} width="64" height="64" alt="" loading="lazy">
+              <div>
+                <p class={`badge ${n.status}`}>{w.status[n.status]}</p>
+                <h3>{n.link ? <a href={n.link[lang]}>{n.title[lang]}</a> : n.title[lang]}</h3>
+                <p>{n.text[lang]}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
+
+  <section class="band soft">
     <div class="wrap">
       <h2>{L.areasTitle}</h2>
       <ul class="areas">
@@ -121,16 +141,16 @@ const videos = content.videos.filter((v) => v.kind === "trailer").slice(0, 2);
   </section>
 
   {hero && (
-    <section class="band soft">
+    <section class="band">
       <div class="wrap">
         <div class="row-head"><h2>{L.gameTitle}</h2><a href={href("games", lang)}>{w.allGames}</a></div>
-        <GameCard item={hero} lang={lang} big />
+        <GameCard item={hero} lang={lang} big extras />
       </div>
     </section>
   )}
 
   {videos.length > 0 && (
-    <section class="band">
+    <section class="band soft">
       <div class="wrap">
         <div class="row-head"><h2>{L.videoTitle}</h2><a href={href("videos", lang)}>{w.allVideos}</a></div>
         <div class="grid two">{videos.map((v) => <VideoCard video={v} lang={lang} />)}</div>
@@ -139,7 +159,7 @@ const videos = content.videos.filter((v) => v.kind === "trailer").slice(0, 2);
   )}
 
   {content.social.length > 0 && (
-    <section class="band soft">
+    <section class="band">
       <div class="wrap">
         <div class="row-head"><h2>{L.socialTitle}</h2><a href={href("social", lang)}>{w.nav.social}</a></div>
         <div class="grid three">{content.social.map((s) => <SocialCard account={s} lang={lang} />)}</div>
