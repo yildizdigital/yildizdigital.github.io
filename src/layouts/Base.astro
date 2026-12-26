@@ -2,6 +2,7 @@
 // Shared frame for every brand page: head tags, header with menu and language switch, footer.
 import { LANGS, ROUTES, t, href } from "../lib/i18n.js";
 import { content } from "../lib/content.js";
+import Icon from "../components/Icon.astro";
 
 const { lang, title, description, alternates, image, jsonld, current } = Astro.props;
 const w = t(lang);
@@ -12,7 +13,6 @@ const shareImage = abs(image ?? site.shareImage);
 const menu = Object.entries(ROUTES)
   .filter(([, r]) => r.menu && (!r.needs || content[r.needs].length))
   .sort((a, b) => a[1].menu - b[1].menu);
-const otherLangs = LANGS.filter((l) => l !== lang && alternates[l]);
 const firstGame = content.games[0];
 ---
 <!DOCTYPE html>
@@ -51,17 +51,27 @@ const firstGame = content.games[0];
         <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>{w.nav[key]}</a>
       ))}
     </nav>
+    <div class="langs" role="group" aria-label={w.langPick}>
+      <Icon name="globe" size={18} />
+      {LANGS.map((l) => l === lang
+        ? <span class="on" aria-current="true">{l.toUpperCase()}</span>
+        : alternates[l] && <a href={alternates[l]} lang={l} hreflang={l} title={t(l).langName}>{l.toUpperCase()}</a>)}
+    </div>
     <details class="nav">
-      <summary>{w.menu}</summary>
-      <nav aria-label={w.menu}>
-        {menu.map(([key]) => (
-          <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>{w.nav[key]}</a>
-        ))}
-      </nav>
+      <summary aria-label={w.menu}><span class="open"><Icon name="menu" /></span><span class="shut"><Icon name="close" /></span></summary>
+      <div class="sheet">
+        <nav aria-label={w.menu}>
+          {menu.map(([key]) => (
+            <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>
+              <span class="ico"><Icon name={key} /></span>
+              <span class="label">{w.nav[key]}<small>{w.navHint[key]}</small></span>
+              <Icon name="chevron" size={18} />
+            </a>
+          ))}
+        </nav>
+        <a class="sheet-mail" href={`mailto:${site.email}`}><Icon name="contact" size={20} />{site.email}</a>
+      </div>
     </details>
-    {otherLangs.map((l) => (
-      <a class="lang" href={alternates[l]} lang={l} hreflang={l}>{t(l).langName}</a>
-    ))}
   </div>
 </header>
 <main id="main">
