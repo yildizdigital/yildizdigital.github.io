@@ -3,6 +3,7 @@ import Base from "../layouts/Base.astro";
 import GameCard from "../components/GameCard.astro";
 import VideoCard from "../components/VideoCard.astro";
 import SocialCard from "../components/SocialCard.astro";
+import Icon from "../components/Icon.astro";
 import { t, href, ROUTES } from "../lib/i18n.js";
 import { content } from "../lib/content.js";
 
@@ -14,8 +15,9 @@ const L = {
   en: {
     title: "Yildiz Digital | Games, apps and animation",
     description: "Yildiz Digital is an independent digital studio from Türkiye. We make mobile games, apps, videos and animation. Our first game, CatMouse, is coming soon to Google Play.",
+    badge: "Independent digital studio from Türkiye",
     h1: "We make games, apps and animated stories.",
-    lead: "Yildiz Digital is an independent digital studio from Türkiye. Every game, film and project on this site is made and published by us.",
+    lead: "Every game, film and project on this site is made and published by Yildiz Digital.",
     seeGames: "See our games",
     contact: "Work with us",
     areasTitle: "What we make",
@@ -34,8 +36,9 @@ const L = {
   tr: {
     title: "Yildiz Digital | Oyunlar, uygulamalar ve animasyon",
     description: "Yildiz Digital, Türkiye'den bağımsız bir dijital stüdyo. Mobil oyunlar, uygulamalar, videolar ve animasyonlar üretiyoruz. İlk oyunumuz CatMouse yakında Google Play'de.",
+    badge: "Türkiye'den bağımsız dijital stüdyo",
     h1: "Oyunlar, uygulamalar ve animasyonlu hikâyeler üretiyoruz.",
-    lead: "Yildiz Digital, Türkiye'den bağımsız bir dijital stüdyo. Bu sitedeki her oyun, film ve proje bizim tarafımızdan üretildi ve yayınlandı.",
+    lead: "Bu sitedeki her oyun, film ve proje Yildiz Digital tarafından üretildi ve yayınlandı.",
     seeGames: "Oyunlarımızı gör",
     contact: "Bizimle çalış",
     areasTitle: "Neler üretiyoruz",
@@ -83,12 +86,16 @@ const videos = content.videos.filter((v) => v.kind === "trailer").slice(0, 2);
 ---
 <Base lang={lang} title={L.title} description={L.description} alternates={alternates} jsonld={jsonld} current="home">
   <section class="hero">
+    <svg class="sky" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      {[[60,60,2.4],[210,330,1.6],[420,40,2],[560,380,1.6],[700,90,1.4],[860,30,2.4],[1000,360,2],[1140,120,1.6],[330,190,1.2],[980,210,1.2],[1180,30,1.4],[20,300,1.6]].map(([x, y, r]) => <circle cx={x} cy={y} r={r} />)}
+    </svg>
     <div class="wrap hero-in">
       <div class="hero-text">
+        <p class="pill"><Icon name="about" size={16} />{L.badge}</p>
         <h1>{L.h1}</h1>
         <p class="lead">{L.lead}</p>
         <p class="act">
-          <a class="button star" href={href("games", lang)}>{L.seeGames}</a>
+          <a class="button star go" href={href("games", lang)}>{L.seeGames}</a>
           <a class="button line" href={href("contact", lang)}>{L.contact}</a>
         </p>
       </div>

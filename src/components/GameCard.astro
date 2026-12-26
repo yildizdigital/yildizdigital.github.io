@@ -18,7 +18,7 @@ const page = pageOf(item, lang);
     <p>{item.summary[lang]}</p>
     <ul class="facts">{item.facts[lang].map((f) => <li>{f}</li>)}</ul>
     <p class="act">
-      <a class="button" href={page}>{w.visitPage(item.shortName)}</a>
+      <a class="button go" href={page}>{w.visitPage(item.shortName)}</a>
       {item.status === "live" && item.store?.googlePlay && <a class="button ghost" href={item.store.googlePlay}>{w.getPlay}</a>}
       {item.status === "testing" && item.testPage && <a class="button ghost" href={item.testPage[lang]}>{w.joinTest}</a>}
     </p>

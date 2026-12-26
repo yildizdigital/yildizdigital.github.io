@@ -45,4 +45,4 @@ GitHub, eski `yildizdigital.github.io` adreslerini yeni alan adına kendisi yön
 
 ## Lisanslar
 
-`public/assets/fonts` içindeki yazı tipleri SIL Open Font License ile kullanılır; lisans dosyaları yanlarındadır.
+`public/assets/fonts` içindeki yazı tipleri (Poppins, Baloo 2 ve CatMouse sayfalarının yazı tipleri) SIL Open Font License ile kullanılır; lisans dosyaları yanlarındadır.
