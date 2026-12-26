@@ -2,7 +2,7 @@
 
 Yildiz Digital'in kurumsal sitesi: https://yildizdigital.github.io
 
-Site [Astro](https://astro.build) ile kayıt dosyalarından üretilir ve GitHub Actions ile GitHub Pages'te yayınlanır.
+Site [Astro](https://astro.build) ile kayıt dosyalarından üretilir. Kaynak dosyalar **kaynak** dalındadır. Bu dala yapılan her değişiklikte GitHub Actions siteyi üretir, kontrol eder ve hazır dosyaları **main** dalına koyar; GitHub Pages siteyi main dalından yayınlar. main dalı elle düzenlenmez.
 
 ## Klasörler
 
