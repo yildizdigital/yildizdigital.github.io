@@ -1,0 +1,83 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import { ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const site = content.site;
+const L = {
+  en: {
+    title: "About us | Yildiz Digital",
+    h1: "About Yildiz Digital",
+    lead: "An independent digital studio from Türkiye, founded in 2026.",
+    visionTitle: "Our vision",
+    vision: [
+      "We want to build a home for small, well-made digital worlds: games you can carry in your pocket, apps that help in everyday life, and stories told with our own characters.",
+      "Yıldız means star in Turkish. We want every project we release to be one that people are glad to come back to.",
+    ],
+    howTitle: "How we work",
+    how: [
+      ["Easy to pick up", "Clear controls, short sessions and games that are kind to your time."],
+      ["Respect for players", "CatMouse can be played offline, and its progress stays on your device."],
+      ["Made with care", "We design, build and test our games, films and projects ourselves."],
+      ["Room to grow", "Games come first. Apps, animation and new digital projects follow under the same roof."],
+    ],
+    ownTitle: "Who owns the work",
+    own: "Every game, app, video, animation, character and brand asset on this site is produced and published by Yildiz Digital and belongs to the Yildiz Digital brand. Where a project uses licensed tools or materials, such as a game engine or a font, they are used under their own licences.",
+    factsTitle: "In short",
+    facts: [["Name", site.name], ["Founded", site.founded], ["Based in", "Türkiye"], ["What we make", "Mobile games, apps, videos and animation"]],
+    contact: "Contact",
+  },
+  tr: {
+    title: "Hakkımızda | Yildiz Digital",
+    h1: "Yildiz Digital hakkında",
+    lead: "Türkiye'den, 2026'da kurulan bağımsız bir dijital stüdyo.",
+    visionTitle: "Vizyonumuz",
+    vision: [
+      "Küçük ama özenle yapılmış dijital dünyalara bir ev kurmak istiyoruz: cebinde taşıyabileceğin oyunlar, günlük hayatı kolaylaştıran uygulamalar ve kendi karakterlerimizle anlatılan hikâyeler.",
+      "Yayınladığımız her projenin, insanların dönüp dönüp açmak istediği bir yıldız olmasını istiyoruz.",
+    ],
+    howTitle: "Nasıl çalışıyoruz",
+    how: [
+      ["Kolay başlanır", "Anlaşılır kontroller, kısa oturumlar ve zamanına saygılı oyunlar."],
+      ["Oyuncuya saygı", "CatMouse internetsiz oynanabilir ve ilerlemen cihazında kalır."],
+      ["Özenle yapılır", "Oyunlarımızı, filmlerimizi ve projelerimizi kendimiz tasarlar, geliştirir ve test ederiz."],
+      ["Büyümeye açık", "Önce oyunlar; uygulamalar, animasyonlar ve yeni dijital projeler aynı çatı altında gelir."],
+    ],
+    ownTitle: "Eserlerin sahibi",
+    own: "Bu sitedeki her oyun, uygulama, video, animasyon, karakter ve marka unsuru Yildiz Digital tarafından üretilmiş, yayınlanmıştır ve Yildiz Digital markasına aittir. Bir projede oyun motoru veya yazı tipi gibi lisanslı araç ya da malzeme kullanıldığında, bunlar kendi lisanslarına uygun olarak kullanılır.",
+    factsTitle: "Kısaca",
+    facts: [["Ad", site.name], ["Kuruluş", site.founded], ["Yer", "Türkiye"], ["Ne üretiyoruz", "Mobil oyunlar, uygulamalar, videolar ve animasyonlar"]],
+    contact: "İletişim",
+  },
+}[lang];
+const alternates = { en: ROUTES.about.en, tr: ROUTES.about.tr };
+---
+<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="about">
+  <PageHead title={L.h1} lead={L.lead} />
+  <section class="band">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>{L.visionTitle}</h2>
+        {L.vision.map((p) => <p>{p}</p>)}
+        <h2>{L.ownTitle}</h2>
+        <p>{L.own}</p>
+        <p class="copy">© {site.copyrightYear} {site.name}.</p>
+      </div>
+      <aside class="facts-box">
+        <h2>{L.factsTitle}</h2>
+        <dl>
+          {L.facts.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}
+          <dt>{L.contact}</dt><dd><a href={`mailto:${site.email}`}>{site.email}</a></dd>
+        </dl>
+      </aside>
+    </div>
+  </section>
+  <section class="band soft">
+    <div class="wrap">
+      <h2>{L.howTitle}</h2>
+      <ul class="areas">{L.how.map(([h, p]) => <li><h3>{h}</h3><p>{p}</p></li>)}</ul>
+    </div>
+  </section>
+</Base>

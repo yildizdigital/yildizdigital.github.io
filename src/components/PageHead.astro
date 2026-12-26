@@ -1,0 +1,11 @@
+---
+// Dark band at the top of each inner page: the page name and one line on what it holds.
+const { title, lead } = Astro.props;
+---
+<section class="head">
+  <div class="wrap">
+    <h1>{title}</h1>
+    {lead && <p class="lead">{lead}</p>}
+    <slot />
+  </div>
+</section>

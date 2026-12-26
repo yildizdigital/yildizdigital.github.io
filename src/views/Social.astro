@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import SocialCard from "../components/SocialCard.astro";
+import { ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const L = {
+  en: { title: "Social media | Yildiz Digital", h1: "Our social media accounts", lead: "Our official accounts. Anything not listed here is not run by Yildiz Digital." },
+  tr: { title: "Sosyal medya hesaplarımız | Yildiz Digital", h1: "Sosyal medya hesaplarımız", lead: "Resmî hesaplarımız. Burada yer almayan hesaplar Yildiz Digital tarafından yönetilmez." },
+}[lang];
+const channels = [...new Set(content.social.map((s) => s.channel))];
+const alternates = { en: ROUTES.social.en, tr: ROUTES.social.tr };
+---
+<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="social">
+  <PageHead title={L.h1} lead={L.lead} />
+  {channels.map((c) => (
+    <section class="band">
+      <div class="wrap">
+        <h2>{c}</h2>
+        <div class="grid three">{content.social.filter((s) => s.channel === c).map((s) => <SocialCard account={s} lang={lang} />)}</div>
+      </div>
+    </section>
+  ))}
+</Base>

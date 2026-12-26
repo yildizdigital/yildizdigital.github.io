@@ -1,0 +1,29 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import VideoCard from "../components/VideoCard.astro";
+import { t, ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const w = t(lang);
+const L = {
+  en: { title: "Videos and animation | Yildiz Digital", h1: "Videos and animation", lead: "Trailers, short films and animation we produce. Videos load from YouTube only when you press play." },
+  tr: { title: "Videolar ve animasyonlar | Yildiz Digital", h1: "Videolar ve animasyonlar", lead: "Ürettiğimiz tanıtım filmleri, kısa filmler ve animasyonlar. Videolar yalnızca oynat düğmesine bastığında YouTube'dan yüklenir." },
+}[lang];
+const kinds = [...new Set(content.videos.map((v) => v.kind))];
+const alternates = { en: ROUTES.videos.en, tr: ROUTES.videos.tr };
+---
+<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="videos">
+  <PageHead title={L.h1} lead={L.lead} />
+  {kinds.map((k) => (
+    <section class="band">
+      <div class="wrap">
+        <h2>{w.videoKind[k]}</h2>
+        <div class:list={["grid", k === "short" ? "four" : "two"]}>
+          {content.videos.filter((v) => v.kind === k).map((v) => <VideoCard video={v} lang={lang} />)}
+        </div>
+      </div>
+    </section>
+  ))}
+</Base>

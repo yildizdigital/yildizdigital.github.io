@@ -1,0 +1,41 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import { t, href, ROUTES } from "../lib/i18n.js";
+import { content, allWorks, pageOf } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const w = t(lang);
+const L = {
+  en: { title: "Projects and work | Yildiz Digital", h1: "Projects and work", lead: "Everything produced under the Yildiz Digital name: games, apps, films and creative projects.", films: "films", filmsText: (n) => `${n} trailers and short films` },
+  tr: { title: "Projelerimiz ve çalışmalarımız | Yildiz Digital", h1: "Projelerimiz ve çalışmalarımız", lead: "Yildiz Digital adı altında üretilen her şey: oyunlar, uygulamalar, filmler ve yaratıcı projeler.", films: "film", filmsText: (n) => `${n} tanıtım filmi ve kısa film` },
+}[lang];
+const works = allWorks();
+const videoCount = (slug) => content.videos.filter((v) => v.project === slug).length;
+const alternates = { en: ROUTES.projects.en, tr: ROUTES.projects.tr };
+---
+<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="projects">
+  <PageHead title={L.h1} lead={L.lead} />
+  <section class="band">
+    <div class="wrap grid three">
+      {works.map(({ kind, item }) => {
+        const isProduct = kind === "game" || kind === "app";
+        const link = isProduct ? pageOf(item, lang) : null;
+        const title = isProduct ? item.name : item.title[lang];
+        const summary = item.summary[lang];
+        const films = isProduct ? videoCount(item.slug) : 0;
+        return (
+          <article class="work">
+            <img src={item.imageSmall ?? item.image} alt="" loading="lazy" width="720" height="327">
+            <div class="work-text">
+              <p class="kind">{w.projectKind[kind]} · {item.year}{isProduct && ` · ${w.status[item.status]}`}</p>
+              <h3>{link ? <a href={link}>{title}</a> : title}</h3>
+              <p>{summary}</p>
+              {films > 0 && <p class="note"><a href={href("videos", lang)}>{L.filmsText(films)}</a></p>}
+            </div>
+          </article>
+        );
+      })}
+    </div>
+  </section>
+</Base>

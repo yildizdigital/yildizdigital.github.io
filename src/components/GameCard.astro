@@ -1,0 +1,28 @@
+---
+// One game or app: picture, status, facts and where to get it.
+import { t } from "../lib/i18n.js";
+import { pageOf } from "../lib/content.js";
+const { item, lang, big = false } = Astro.props;
+const w = t(lang);
+const page = pageOf(item, lang);
+---
+<article class:list={["game", { big }]}>
+  <a class="game-pic" href={page} tabindex="-1" aria-hidden="true">
+    <img src={item.image} srcset={item.imageSmall ? `${item.imageSmall} 720w, ${item.image} ${item.imageWidth ?? 1400}w` : undefined}
+      sizes={big ? "(min-width: 960px) 56vw, 94vw" : "(min-width: 960px) 40vw, 94vw"}
+      width={item.imageWidth ?? 1400} height={item.imageHeight ?? 636} alt="" loading={big ? "eager" : "lazy"}>
+  </a>
+  <div class="game-text">
+    <p class={`badge ${item.status}`}>{w.status[item.status]}</p>
+    <h3>{item.logo ? <img class="game-logo" src={item.logo} srcset={item.logoSmall ? `${item.logoSmall} 640w, ${item.logo} 900w` : undefined} sizes="(min-width: 960px) 380px, 70vw" width="900" height="158" alt={item.name}> : item.name}</h3>
+    <p>{item.summary[lang]}</p>
+    <ul class="facts">{item.facts[lang].map((f) => <li>{f}</li>)}</ul>
+    <p class="act">
+      <a class="button" href={page}>{w.visitPage(item.shortName)}</a>
+      {item.status === "live" && item.store?.googlePlay
+        ? <a class="button ghost" href={item.store.googlePlay}>{w.getPlay}</a>
+        : <span class="note">{item.platforms?.join(", ")} · {w.comingPlay}</span>}
+    </p>
+    <p class="madeby">{w.madeBy}</p>
+  </div>
+</article>

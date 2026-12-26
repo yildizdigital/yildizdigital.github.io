@@ -1,0 +1,12 @@
+{
+  "id": "brand-identity",
+  "order": 1,
+  "kind": "design",
+  "year": "2026",
+  "image": "/assets/og-home.jpg",
+  "title": { "en": "Yildiz Digital brand identity", "tr": "Yildiz Digital marka kimliği" },
+  "summary": {
+    "en": "Our star logo, colours and this website, designed and built in-house.",
+    "tr": "Yıldız logomuz, renklerimiz ve bu site; hepsi kendi bünyemizde tasarlandı ve kuruldu."
+  }
+}

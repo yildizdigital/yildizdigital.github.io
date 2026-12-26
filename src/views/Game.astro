@@ -1,0 +1,42 @@
+---
+// Page for a new game or app that has no hand-made page of its own. Filled from its data file.
+import Base from "../layouts/Base.astro";
+import VideoCard from "../components/VideoCard.astro";
+import { t, LANGS } from "../lib/i18n.js";
+import { content, pageOf } from "../lib/content.js";
+
+const { lang, item } = Astro.props;
+const w = t(lang);
+const alternates = Object.fromEntries(LANGS.map((l) => [l, pageOf(item, l)]));
+const videos = content.videos.filter((v) => v.project === item.slug);
+---
+<Base lang={lang} title={`${item.name} | Yildiz Digital`} description={item.summary[lang]} alternates={alternates} image={item.image} current={content.apps.includes(item) ? "apps" : "games"}>
+  <section class="head">
+    <div class="wrap">
+      <p class={`badge ${item.status}`}>{w.status[item.status]}</p>
+      <h1>{item.name}</h1>
+      <p class="lead">{item.summary[lang]}</p>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap split">
+      <div class="prose">
+        <img src={item.image} alt="" width={item.imageWidth ?? 1400} height={item.imageHeight ?? 636}>
+        {item.description[lang].split("\n\n").map((p) => <p>{p}</p>)}
+      </div>
+      <aside class="facts-box">
+        <ul class="facts">{item.facts[lang].map((f) => <li>{f}</li>)}</ul>
+        <p class="act">
+          {item.status === "live" && item.store?.googlePlay
+            ? <a class="button" href={item.store.googlePlay}>{w.getPlay}</a>
+            : <span class="note">{item.platforms?.join(", ")} · {w.comingPlay}</span>}
+        </p>
+        <p class="madeby">{w.madeBy}</p>
+        {item.legal && <ul class="legal"><li><a href={item.legal.privacy[lang]}>{w.privacyOf(item.shortName)}</a></li><li><a href={item.legal.terms[lang]}>{w.termsOf(item.shortName)}</a></li></ul>}
+      </aside>
+    </div>
+  </section>
+  {videos.length > 0 && (
+    <section class="band soft"><div class="wrap grid two">{videos.map((v) => <VideoCard video={v} lang={lang} />)}</div></section>
+  )}
+</Base>

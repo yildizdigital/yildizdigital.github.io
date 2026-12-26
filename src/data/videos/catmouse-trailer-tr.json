@@ -1,0 +1,15 @@
+{
+  "id": "catmouse-trailer-tr",
+  "order": 1,
+  "kind": "trailer",
+  "youtube": "TXFM1SNyqXI",
+  "project": "catmouse",
+  "language": "tr",
+  "date": "2026-12",
+  "poster": "/assets/catmouse/tr/5-1280.webp",
+  "posterSmall": "/assets/catmouse/tr/5-640.webp",
+  "title": {
+    "en": "CatMouse trailer (Turkish)",
+    "tr": "CatMouse tanıtım filmi (Türkçe)"
+  }
+}

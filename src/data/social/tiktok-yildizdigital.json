@@ -1,0 +1,13 @@
+{
+  "id": "tiktok-yildizdigital",
+  "order": 2,
+  "active": true,
+  "platform": "TikTok",
+  "handle": "@yildizdigital",
+  "url": "https://www.tiktok.com/@yildizdigital",
+  "channel": "Yildiz Digital",
+  "about": {
+    "en": "Short clips from CatMouse and behind the scenes.",
+    "tr": "CatMouse'tan kısa klipler ve perde arkası."
+  }
+}

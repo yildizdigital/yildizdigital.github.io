@@ -1,0 +1,108 @@
+---
+// Shared frame for every brand page: head tags, header with menu and language switch, footer.
+import { LANGS, ROUTES, t, href } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang, title, description, alternates, image, jsonld, current } = Astro.props;
+const w = t(lang);
+const site = content.site;
+const abs = (path) => new URL(path, Astro.site).href;
+const canonical = abs(alternates[lang]);
+const shareImage = abs(image ?? site.shareImage);
+const menu = Object.entries(ROUTES)
+  .filter(([, r]) => r.menu && (!r.needs || content[r.needs].length))
+  .sort((a, b) => a[1].menu - b[1].menu);
+const otherLangs = LANGS.filter((l) => l !== lang && alternates[l]);
+const firstGame = content.games[0];
+---
+<!DOCTYPE html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+{LANGS.filter((l) => alternates[l]).map((l) => <link rel="alternate" hreflang={l} href={abs(alternates[l])}>)}
+{alternates.en && <link rel="alternate" hreflang="x-default" href={abs(alternates.en)}>}
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:site_name" content={site.name}>
+<meta property="og:type" content="website">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={shareImage}>
+<meta property="og:image:alt" content={title}>
+<meta property="og:locale" content={lang === "tr" ? "tr_TR" : "en_US"}>
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17213F">
+<link rel="preload" href="/assets/fonts/poppins.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/brand.css">
+{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+</head>
+<body>
+<a class="skip" href="#main">{w.skip}</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="logo" href={href("home", lang)}><img src={site.logoOnDark} width="196" height="35" alt={site.name}></a>
+    <nav class="menu" aria-label={w.menu}>
+      {menu.map(([key]) => (
+        <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>{w.nav[key]}</a>
+      ))}
+    </nav>
+    <details class="nav">
+      <summary>{w.menu}</summary>
+      <nav aria-label={w.menu}>
+        {menu.map(([key]) => (
+          <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>{w.nav[key]}</a>
+        ))}
+      </nav>
+    </details>
+    {otherLangs.map((l) => (
+      <a class="lang" href={alternates[l]} lang={l} hreflang={l}>{t(l).langName}</a>
+    ))}
+  </div>
+</header>
+<main id="main">
+  <slot />
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <img src={site.logoOnDark} width="196" height="35" alt={site.name} loading="lazy">
+      <p>{w.footerLine}</p>
+      <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
+    </div>
+    <div>
+      <h2>{w.footerExplore}</h2>
+      <ul>
+        {menu.map(([key]) => <li><a href={href(key, lang)}>{w.nav[key]}</a></li>)}
+        <li><a href={href("press", lang)}>{w.nav.press}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>{w.footerLegal}</h2>
+      <ul>
+        {content.games.filter((g) => g.legal).map((g) => (
+          <>
+            <li><a href={g.legal.privacy[lang]}>{w.privacyOf(g.shortName)}</a></li>
+            <li><a href={g.legal.terms[lang]}>{w.termsOf(g.shortName)}</a></li>
+          </>
+        ))}
+      </ul>
+    </div>
+    <div>
+      <h2>{w.footerFollow}</h2>
+      <ul>
+        {content.social.map((s) => <li><a href={s.url} rel="me">{s.platform} · {s.handle}</a></li>)}
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-legal">
+    <p>© {site.copyrightYear} {site.name}. {w.rights}</p>
+  </div>
+</footer>
+<script src="/assets/brand.js" defer></script>
+</body>
+</html>

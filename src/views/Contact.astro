@@ -1,0 +1,53 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import { t, href, ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const w = t(lang);
+const site = content.site;
+const mail = (subject) => `mailto:${site.email}?subject=${encodeURIComponent(subject)}`;
+const L = {
+  en: {
+    title: "Press and contact | Yildiz Digital",
+    h1: "Press and contact",
+    lead: "Support, press and collaboration requests all reach us at one address.",
+    cards: [
+      { h: "Player support", p: "Tell us the game, your phone model and Android version, and what happened.", subject: "Support", cta: "Write about support" },
+      { h: "Collaboration and business", p: "Publishing, partnerships, licensing or a project idea: tell us briefly who you are and what you have in mind.", subject: "Collaboration", cta: "Write about a collaboration" },
+      { h: "Press", p: "Logos, pictures and facts are ready in our press kit. Write to us for interviews or review copies.", subject: "Press", cta: "Write to us as press", kit: "Open the press kit" },
+    ],
+  },
+  tr: {
+    title: "Basın ve iletişim | Yildiz Digital",
+    h1: "Basın ve iletişim",
+    lead: "Destek, basın ve iş birliği taleplerinin hepsi tek adresten bize ulaşır.",
+    cards: [
+      { h: "Oyuncu desteği", p: "Oyunun adını, telefon modelini, Android sürümünü ve ne olduğunu yaz.", subject: "Destek", cta: "Destek için yaz" },
+      { h: "İş birliği ve iş teklifleri", p: "Yayıncılık, ortaklık, lisans ya da bir proje fikri: kim olduğunu ve ne düşündüğünü kısaca anlat.", subject: "İş birliği", cta: "İş birliği için yaz" },
+      { h: "Basın", p: "Logolar, görseller ve bilgiler basın kitimizde hazır. Röportaj ve inceleme talepleri için bize yaz.", subject: "Basın", cta: "Basın olarak yaz", kit: "Basın kitini aç" },
+    ],
+  },
+}[lang];
+const alternates = { en: ROUTES.contact.en, tr: ROUTES.contact.tr };
+---
+<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="contact">
+  <PageHead title={L.h1} lead={L.lead}>
+    <p class="big-mail"><a href={`mailto:${site.email}`}>{site.email}</a></p>
+  </PageHead>
+  <section class="band">
+    <div class="wrap grid three">
+      {L.cards.map((c) => (
+        <article class="card">
+          <h2>{c.h}</h2>
+          <p>{c.p}</p>
+          <p class="act">
+            <a class="button" href={mail(c.subject)}>{c.cta}</a>
+            {c.kit && <a class="button ghost" href={href("press", lang)}>{c.kit}</a>}
+          </p>
+        </article>
+      ))}
+    </div>
+  </section>
+</Base>

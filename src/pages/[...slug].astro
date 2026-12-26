@@ -1,0 +1,33 @@
+---
+// Builds every brand page in every language from one list of addresses (src/lib/i18n.js).
+import { LANGS, ROUTES } from "../lib/i18n.js";
+import { content, pageOf } from "../lib/content.js";
+import Home from "../views/Home.astro";
+import Games from "../views/Games.astro";
+import Videos from "../views/Videos.astro";
+import Social from "../views/Social.astro";
+import Projects from "../views/Projects.astro";
+import About from "../views/About.astro";
+import Contact from "../views/Contact.astro";
+import Press from "../views/Press.astro";
+import Game from "../views/Game.astro";
+
+export function getStaticPaths() {
+  const toSlug = (path) => (path === "/" ? undefined : path.replace(/^\/|\/$/g, ""));
+  const paths = [];
+  for (const [key, route] of Object.entries(ROUTES)) {
+    if (route.needs && !content[route.needs].length) continue;
+    for (const lang of LANGS) paths.push({ params: { slug: toSlug(route[lang]) }, props: { key, lang } });
+  }
+  // New games and apps get a page from their data file; older ones keep their own pages.
+  for (const item of [...content.games, ...content.apps].filter((i) => !i.existingPage)) {
+    for (const lang of LANGS) paths.push({ params: { slug: toSlug(pageOf(item, lang)) }, props: { key: "item", lang, item } });
+  }
+  return paths;
+}
+
+const { key, lang, item } = Astro.props;
+const views = { home: Home, games: Games, apps: Games, videos: Videos, social: Social, projects: Projects, about: About, contact: Contact, press: Press, item: Game };
+const View = views[key];
+---
+<View lang={lang} item={item} kind={key === "apps" ? "apps" : "games"} />

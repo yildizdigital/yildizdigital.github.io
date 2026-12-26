@@ -1,0 +1,13 @@
+{
+  "id": "tiktok-purrtakal",
+  "order": 10,
+  "active": false,
+  "platform": "TikTok",
+  "handle": "@purrtakal",
+  "url": "https://www.tiktok.com/@purrtakal",
+  "channel": "Purrtakal",
+  "about": {
+    "en": "Purrtakal, our cat video channel: short, wordless cat stories.",
+    "tr": "Kedi video kanalımız Purrtakal: kısa ve sözsüz kedi hikâyeleri."
+  }
+}

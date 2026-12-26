@@ -1,0 +1,30 @@
+{
+  "slug": "catmouse",
+  "order": 1,
+  "status": "testing",
+  "existingPage": true,
+  "name": "CatMouse: Cat & Mouse Chase",
+  "shortName": "CatMouse",
+  "year": "2026",
+  "platforms": ["Android"],
+  "page": { "en": "/catmouse/", "tr": "/catmouse/tr/" },
+  "store": { "googlePlay": "https://play.google.com/store/apps/details?id=com.yildizdigital.catmouse" },
+  "image": "/assets/catmouse/hero-1400.webp",
+  "imageSmall": "/assets/catmouse/hero-720.webp",
+  "imageWidth": 1400,
+  "imageHeight": 636,
+  "logo": "/assets/catmouse/logo.webp",
+  "logoSmall": "/assets/catmouse/logo-640.webp",
+  "summary": {
+    "en": "A chubby orange cat, sneaky mice and a dog with a very good nose. Chase, hide and solve little puzzles across five worlds.",
+    "tr": "Tombul turuncu bir kedi, kurnaz fareler ve burnu iyi koku alan bir köpek. Beş dünyada kovala, saklan ve küçük bulmacaları çöz."
+  },
+  "facts": {
+    "en": ["5 worlds", "50 levels", "10 cats to raise", "11 languages"],
+    "tr": ["5 dünya", "50 bölüm", "Büyütülecek 10 kedi", "11 dil"]
+  },
+  "legal": {
+    "privacy": { "en": "/catmouse/privacy.html#en", "tr": "/catmouse/privacy.html#tr" },
+    "terms": { "en": "/catmouse/terms.html#en", "tr": "/catmouse/terms.html#tr" }
+  }
+}

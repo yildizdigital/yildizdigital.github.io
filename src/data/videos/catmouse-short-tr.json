@@ -1,0 +1,12 @@
+{
+  "id": "catmouse-short-tr",
+  "order": 3,
+  "kind": "short",
+  "youtube": "qoZn21sfUcc",
+  "project": "catmouse",
+  "language": "tr",
+  "date": "2026-12",
+  "poster": "/assets/catmouse/hero-m-720.webp",
+  "posterSmall": "/assets/catmouse/hero-m-720.webp",
+  "title": { "en": "CatMouse short film (Turkish)", "tr": "CatMouse kısa film (Türkçe)" }
+}

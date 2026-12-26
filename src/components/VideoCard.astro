@@ -1,0 +1,17 @@
+---
+// A video that loads YouTube only when the visitor presses play (no cookies before that).
+import { t } from "../lib/i18n.js";
+const { video, lang } = Astro.props;
+const w = t(lang);
+const title = video.title[lang];
+---
+<article class:list={["video", video.kind]}>
+  <div class="frame">
+    <button class="play" type="button" data-video={video.youtube} aria-label={w.watch(title)}>
+      <img src={video.posterSmall ?? video.poster} alt="" loading="lazy" width="640" height="360">
+      <span class="tri" aria-hidden="true"></span>
+    </button>
+  </div>
+  <p class="kind">{w.videoKind[video.kind]} · {w.langLabel[video.language] ?? video.language}</p>
+  <h3>{title}</h3>
+</article>

@@ -1,0 +1,89 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import { ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const site = content.site;
+const game = content.games[0];
+const L = {
+  en: {
+    title: "Press kit | Yildiz Digital",
+    h1: "Press kit",
+    lead: "Logos, pictures and short descriptions you may use when writing about Yildiz Digital and our games.",
+    aboutTitle: "Yildiz Digital in short",
+    about: "Yildiz Digital is an independent digital studio from Türkiye, founded in 2026. It makes mobile games, apps, videos and animation. Its first game, CatMouse: Cat & Mouse Chase, is a cat and mouse chase for Android with 5 worlds, 50 levels and 10 cats to raise, in 11 languages.",
+    logosTitle: "Logos",
+    onLight: "For light backgrounds",
+    onDark: "For dark backgrounds",
+    download: "Download SVG",
+    gameTitle: "CatMouse pictures",
+    keyArt: "Key art (2200 × 1000)",
+    gameLogo: "Game logo",
+    shots: "Screenshots",
+    open: "Open full size",
+    useTitle: "Using these files",
+    use: "You may use these files to write about, review or share Yildiz Digital and our games. Please do not change the logos, and do not use them to suggest that we endorse another product.",
+    ask: "Need something else? Write to",
+  },
+  tr: {
+    title: "Basın kiti | Yildiz Digital",
+    h1: "Basın kiti",
+    lead: "Yildiz Digital ve oyunlarımız hakkında yazarken kullanabileceğin logolar, görseller ve kısa tanıtım metinleri.",
+    aboutTitle: "Kısaca Yildiz Digital",
+    about: "Yildiz Digital, 2026'da kurulan, Türkiye'den bağımsız bir dijital stüdyodur. Mobil oyunlar, uygulamalar, videolar ve animasyonlar üretir. İlk oyunu CatMouse: Cat & Mouse Chase, Android için 5 dünya, 50 bölüm ve büyütülecek 10 kedi sunan, 11 dilde oynanabilen bir kedi fare kovalamaca oyunudur.",
+    logosTitle: "Logolar",
+    onLight: "Açık zemin için",
+    onDark: "Koyu zemin için",
+    download: "SVG indir",
+    gameTitle: "CatMouse görselleri",
+    keyArt: "Ana görsel (2200 × 1000)",
+    gameLogo: "Oyun logosu",
+    shots: "Ekran görüntüleri",
+    open: "Tam boyut aç",
+    useTitle: "Dosyaların kullanımı",
+    use: "Bu dosyaları Yildiz Digital ve oyunlarımız hakkında yazmak, inceleme yapmak veya paylaşmak için kullanabilirsin. Lütfen logoları değiştirme ve başka bir ürünü desteklediğimiz izlenimi verecek şekilde kullanma.",
+    ask: "Başka bir şeye mi ihtiyacın var? Yaz:",
+  },
+}[lang];
+const shotLang = lang;
+const shots = [1, 2, 3, 4].map((n) => `/assets/catmouse/${shotLang}/${n}-1280.webp`);
+const alternates = { en: ROUTES.press.en, tr: ROUTES.press.tr };
+---
+<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="contact">
+  <PageHead title={L.h1} lead={L.lead} />
+  <section class="band">
+    <div class="wrap split">
+      <div class="prose">
+        <h2>{L.aboutTitle}</h2>
+        <p>{L.about}</p>
+        <h2>{L.useTitle}</h2>
+        <p>{L.use}</p>
+        <p>{L.ask} <a href={`mailto:${site.email}?subject=Press`}>{site.email}</a></p>
+      </div>
+      <div>
+        <h2>{L.logosTitle}</h2>
+        <div class="logo-tiles">
+          <figure class="tile light"><img src={site.logoOnLight} width="224" height="40" alt={site.name}><figcaption>{L.onLight} · <a href={site.logoOnLight} download>{L.download}</a></figcaption></figure>
+          <figure class="tile dark"><img src={site.logoOnDark} width="224" height="40" alt={site.name}><figcaption>{L.onDark} · <a href={site.logoOnDark} download>{L.download}</a></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  {game && (
+    <section class="band soft">
+      <div class="wrap">
+        <h2>{L.gameTitle}</h2>
+        <div class="grid two">
+          <figure class="tile"><img src="/assets/catmouse/hero-1400.webp" width="1400" height="636" alt="CatMouse" loading="lazy"><figcaption>{L.keyArt} · <a href="/assets/catmouse/hero-2200.webp">{L.open}</a></figcaption></figure>
+          <figure class="tile cream"><img src="/assets/catmouse/logo.webp" width="900" height="158" alt="CatMouse logo" loading="lazy"><figcaption>{L.gameLogo} · <a href="/assets/catmouse/logo.webp">{L.open}</a></figcaption></figure>
+        </div>
+        <h3>{L.shots}</h3>
+        <div class="grid four">
+          {shots.map((s, i) => <a class="shot" href={s}><img src={s.replace("-1280", "-640")} alt={`CatMouse ${i + 1}`} loading="lazy"></a>)}
+        </div>
+      </div>
+    </section>
+  )}
+</Base>

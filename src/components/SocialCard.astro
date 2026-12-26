@@ -1,0 +1,12 @@
+---
+// One social media account as a simple link card (no tracking scripts from the platform).
+import { t } from "../lib/i18n.js";
+const { account, lang } = Astro.props;
+const w = t(lang);
+---
+<article class="social">
+  <p class="platform">{account.platform}</p>
+  <h3>{account.handle}</h3>
+  <p>{account.about[lang]}</p>
+  <p class="act"><a class="button ghost" href={account.url} rel="me">{w.follow}</a></p>
+</article>

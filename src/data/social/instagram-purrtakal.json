@@ -1,0 +1,13 @@
+{
+  "id": "instagram-purrtakal",
+  "order": 10,
+  "active": false,
+  "platform": "Instagram",
+  "handle": "@purrtakal",
+  "url": "https://www.instagram.com/purrtakal/",
+  "channel": "Purrtakal",
+  "about": {
+    "en": "Purrtakal, our cat video channel: short, wordless cat stories.",
+    "tr": "Kedi video kanalımız Purrtakal: kısa ve sözsüz kedi hikâyeleri."
+  }
+}

@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import GameCard from "../components/GameCard.astro";
+import { ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang, kind = "games" } = Astro.props;
+const items = content[kind];
+const L = {
+  games: {
+    en: { title: "Our games | Yildiz Digital", h1: "Our games", lead: "Every game we have made or are making, in one place.", next: "Our next game is in planning. It will appear here when we announce it." },
+    tr: { title: "Oyunlarımız | Yildiz Digital", h1: "Oyunlarımız", lead: "Geliştirdiğimiz ve geliştirmekte olduğumuz tüm oyunlar tek yerde.", next: "Sıradaki oyunumuz planlama aşamasında. Duyurduğumuzda burada yer alacak." },
+  },
+  apps: {
+    en: { title: "Our apps | Yildiz Digital", h1: "Our apps", lead: "Mobile apps and software we have published or are building.", next: "" },
+    tr: { title: "Uygulamalarımız | Yildiz Digital", h1: "Uygulamalarımız", lead: "Yayınladığımız ve geliştirdiğimiz mobil uygulamalar ve yazılımlar.", next: "" },
+  },
+}[kind][lang];
+const desc = L.lead;
+const alternates = { en: ROUTES[kind].en, tr: ROUTES[kind].tr };
+---
+<Base lang={lang} title={L.title} description={desc} alternates={alternates} current={kind}>
+  <PageHead title={L.h1} lead={L.lead} />
+  <section class="band">
+    <div class="wrap stack-list">
+      {items.map((g, i) => <GameCard item={g} lang={lang} big={i === 0} />)}
+      {L.next && <p class="note center">{L.next}</p>}
+    </div>
+  </section>
+</Base>
