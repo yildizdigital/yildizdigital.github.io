@@ -1,5 +1,3 @@
-# yildizdigital.github.io
+# Yildiz Digital web site (published files)
 
-Website of Yildiz Digital and its game CatMouse: https://yildizdigital.github.io
-
-Fonts in `assets/fonts` are under the SIL Open Font License; the licence files are next to them.
+This branch holds the finished site that GitHub Pages serves. Do not edit it by hand: change the **kaynak** branch, and the site is rebuilt and put here automatically.

@@ -2,17 +2,115 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://yildizdigital.github.io/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/"/>
   </url>
   <url>
     <loc>https://yildizdigital.github.io/tr/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/games/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/games/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/oyunlar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/games/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/tr/oyunlar/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/games/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/oyunlar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/games/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/videos/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/videos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/videolar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/videos/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/tr/videolar/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/videos/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/videolar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/videos/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/social/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/social/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/sosyal-medya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/social/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/tr/sosyal-medya/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/social/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/sosyal-medya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/social/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/projects/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/projeler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/projects/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/tr/projeler/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/projects/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/projeler/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/projects/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/about/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/hakkimizda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/tr/hakkimizda/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/hakkimizda/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/about/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/press/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/press/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/basin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/press/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/tr/basin/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/press/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/basin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/press/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/contact/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/iletisim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/contact/"/>
+  </url>
+  <url>
+    <loc>https://yildizdigital.github.io/tr/iletisim/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.github.io/tr/iletisim/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.github.io/contact/"/>
   </url>
   <url>
     <loc>https://yildizdigital.github.io/catmouse/</loc>
