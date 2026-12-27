@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yildizdigital.github.io/sitemap.xml
+Sitemap: https://yildizdigital.net/sitemap.xml

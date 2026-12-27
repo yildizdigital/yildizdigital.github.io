@@ -22,9 +22,10 @@ export function GET({ site }) {
   const brand = groups.flatMap((g) => LANGS.map((l) => entry(g, l)));
   const ownPaths = new Set(groups.flatMap((g) => LANGS.map((l) => abs(g[l]))));
   // Older entries keep their text, but their address follows the current site address.
-  const oldSite = "https://yildizdigital.github.io/";
+  // The hand-made pages' entries are written with the site's address; use whatever address this build serves.
+  const written = ["https://yildizdigital.net/"];
   const older = [...legacy.matchAll(/<url>[\s\S]*?<\/url>/g)]
-    .map((m) => m[0].replaceAll(oldSite, abs("/")))
+    .map((m) => written.reduce((block, prefix) => block.replaceAll(prefix, abs("/")), m[0]))
     .filter((block) => !ownPaths.has(block.match(/<loc>([^<]+)<\/loc>/)[1]))
     .map((block) => `  ${block.trim()}`);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${[...brand, ...older].join("\n")}\n</urlset>\n`;

@@ -5,7 +5,6 @@ import { readdir, readFile, stat } from "node:fs/promises";
 import { join } from "node:path";
 
 const DIST = "dist";
-const OLD = "https://yildizdigital.github.io";
 const problems = [];
 
 const exists = async (p) => stat(p).then(() => true, () => false);
@@ -16,7 +15,7 @@ const fileFor = (path) => {
 
 // 1. Addresses that Google Play, AdMob, testers and search engines already use.
 const legacy = await readFile("src/data/legacy-sitemap.xml", "utf8");
-const mustKeep = [...legacy.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(OLD, ""));
+const mustKeep = [...legacy.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(/^https:\/\/[^/]+/, ""));
 mustKeep.push(
   "/catmouse/test/", "/catmouse/test/en.html", "/app-ads.txt", "/robots.txt", "/sitemap.xml", "/404.html",
   "/favicon.ico", "/.nojekyll", "/googlec320c03615477aa6.html", "/9eb66bec88f2b611208f97a698b92d16.txt",
