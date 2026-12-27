@@ -48,7 +48,7 @@ const firstGame = content.games[0];
 <a class="skip" href="#main">{w.skip}</a>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="logo" href={href("home", lang)}><img src={site.logoOnDark} width="196" height="35" alt={site.name}></a>
+    <a class="logo" href={href("home", lang)}><img src={site.logoOnDark} width="160" height="35" alt={site.name}></a>
     <nav class="menu" aria-label={w.menu}>
       {menu.map(([key]) => (
         <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>{w.nav[key]}</a>
@@ -83,7 +83,7 @@ const firstGame = content.games[0];
 <footer class="foot">
   <div class="wrap foot-in">
     <div class="foot-brand">
-      <img src={site.logoOnDark} width="196" height="35" alt={site.name} loading="lazy">
+      <img src={site.logoOnDark} width="160" height="35" alt={site.name} loading="lazy">
       <p>{w.footerLine}</p>
       <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
     </div>
