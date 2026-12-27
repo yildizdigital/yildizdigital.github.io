@@ -42,7 +42,7 @@ for (const page of pages) {
   const html = await readFile(page, "utf8");
   const refs = [...html.matchAll(/(?:href|src|content)="(\/[^"#?]*)/g)].map((m) => m[1]).filter((r) => !r.startsWith("//"));
   // Full addresses of this site (canonical, language links, share images) must point to real files too.
-  const self = (process.env.SITE_URL || OLD).replace(/\/$/, "");
+  const self = (process.env.SITE_URL || "https://yildizdigital.net").replace(/\/$/, "");
   const esc = self.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   refs.push(...[...html.matchAll(new RegExp(`(?:href|src|content)="${esc}(/[^"#?]*)`, "g"))].map((m) => m[1]));
   const srcsets = [...html.matchAll(/srcset="([^"]+)"/g)].flatMap((m) => m[1].split(",").map((s) => s.trim().split(/\s+/)[0]));

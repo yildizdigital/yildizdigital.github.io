@@ -2,7 +2,7 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: process.env.SITE_URL || "https://yildizdigital.github.io",
+  site: process.env.SITE_URL || "https://yildizdigital.net",
   trailingSlash: "always",
   build: { format: "directory" },
   compressHTML: false,

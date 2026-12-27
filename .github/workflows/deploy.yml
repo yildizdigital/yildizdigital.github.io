@@ -28,8 +28,8 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          # Change this one value when the site moves to its own domain, e.g. https://yildizdigital.com
-          SITE_URL: https://yildizdigital.github.io
+          # Change this one value when the site moves to its own domain, currently https://yildizdigital.net
+          SITE_URL: https://yildizdigital.net
       - name: Put the finished site on main
         run: |
           git fetch origin main
