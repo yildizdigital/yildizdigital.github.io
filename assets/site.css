@@ -108,6 +108,8 @@ footer p{margin:0;color:#c9d0e6}
 .project h2 img{width:min(20rem,100%)}
 .button{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;background:var(--clay);color:#fff;text-decoration:none;font-family:var(--head)}
 .button:hover{background:var(--clay-deep)}
+.button.alt{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.button.alt:hover{background:#0000000d}
 .contact{padding-bottom:clamp(3rem,7vw,5.5rem)}
 .contact p{margin-bottom:.4rem;color:#d9dff0}
 .mail{font-family:var(--head);font-size:clamp(1.15rem,.8rem + 1.8vw,1.8rem);color:#fff;text-decoration-color:var(--star);text-underline-offset:.25em;overflow-wrap:anywhere}
