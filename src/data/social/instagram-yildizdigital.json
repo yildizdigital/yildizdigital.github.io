@@ -1,0 +1,13 @@
+{
+  "id": "instagram-yildizdigital",
+  "order": 3,
+  "active": true,
+  "platform": "Instagram",
+  "handle": "@yildiz.digital",
+  "url": "https://www.instagram.com/yildiz.digital/",
+  "channel": "Yildiz Digital",
+  "about": {
+    "en": "News, game posters and behind the scenes.",
+    "tr": "Haberler, oyun afişleri ve yapım arkası."
+  }
+}
