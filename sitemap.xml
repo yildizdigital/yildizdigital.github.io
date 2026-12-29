@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yildizdigital.net/</loc>
     <lastmod>2026-12-29</lastmod>
@@ -155,6 +155,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/en/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/tr/</loc>
@@ -171,6 +180,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/tr/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/de/</loc>
@@ -187,6 +205,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/de/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/es/</loc>
@@ -203,6 +230,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/es/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/pt-br/</loc>
@@ -219,6 +255,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/pt-BR/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/fr/</loc>
@@ -235,6 +280,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/fr/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/id/</loc>
@@ -251,6 +305,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/id/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/vi/</loc>
@@ -267,6 +330,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/vi/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/hi/</loc>
@@ -283,6 +355,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hi/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/ja/</loc>
@@ -299,6 +380,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ja/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/ko/</loc>
@@ -315,18 +405,53 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/"/>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/hero-2200.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/1-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/2-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/3-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/4-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/5-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/6-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/7-1280.webp</image:loc></image:image>
+    <image:image><image:loc>https://yildizdigital.net/assets/catmouse/ko/8-1280.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yildizdigital.net/catmouse/fr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://yildizdigital.net/catmouse/id/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://yildizdigital.net/catmouse/vi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://yildizdigital.net/catmouse/fr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://yildizdigital.net/catmouse/id/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://yildizdigital.net/catmouse/vi/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/de/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -336,10 +461,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/es/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -349,10 +477,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/pt-br/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -362,10 +493,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/fr/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -375,10 +509,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/id/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -388,10 +525,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/vi/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -401,10 +541,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/hi/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -414,10 +557,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/ja/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -427,10 +573,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/ko/privacy.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/privacy.html"/>
@@ -440,10 +589,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/privacy.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/de/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -453,10 +605,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/es/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -466,10 +621,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/pt-br/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -479,10 +637,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/fr/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -492,10 +653,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/id/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -505,10 +669,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/vi/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -518,10 +685,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/hi/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -531,10 +701,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/ja/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -544,10 +717,13 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
   <url>
     <loc>https://yildizdigital.net/catmouse/ko/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yildizdigital.net/catmouse/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yildizdigital.net/catmouse/terms.html"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://yildizdigital.net/catmouse/de/terms.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://yildizdigital.net/catmouse/es/terms.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://yildizdigital.net/catmouse/pt-br/terms.html"/>
@@ -557,5 +733,6 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://yildizdigital.net/catmouse/hi/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://yildizdigital.net/catmouse/ja/terms.html"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://yildizdigital.net/catmouse/ko/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yildizdigital.net/catmouse/terms.html"/>
   </url>
 </urlset>
