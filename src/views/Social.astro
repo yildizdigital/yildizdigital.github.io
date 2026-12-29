@@ -7,13 +7,13 @@ import { content } from "../lib/content.js";
 
 const { lang } = Astro.props;
 const L = {
-  en: { title: "Social media | Yildiz Digital", h1: "Our social media accounts", lead: "Our official accounts. Anything not listed here is not run by Yildiz Digital." },
-  tr: { title: "Sosyal medya hesaplarımız | Yildiz Digital", h1: "Sosyal medya hesaplarımız", lead: "Resmî hesaplarımız. Burada yer almayan hesaplar Yildiz Digital tarafından yönetilmez." },
+  en: { title: "Social media | Yildiz Digital", description: "The official YouTube, TikTok and Instagram accounts of Yildiz Digital. Follow us for CatMouse trailers, short videos and game news.", h1: "Our social media accounts", lead: "Our official accounts. Anything not listed here is not run by Yildiz Digital." },
+  tr: { title: "Sosyal medya hesaplarımız | Yildiz Digital", description: "Yildiz Digital'in resmî YouTube, TikTok ve Instagram hesapları. CatMouse filmleri, kısa videolar ve oyun haberleri için bizi takip et.", h1: "Sosyal medya hesaplarımız", lead: "Resmî hesaplarımız. Burada yer almayan hesaplar Yildiz Digital tarafından yönetilmez." },
 }[lang];
 const channels = [...new Set(content.social.map((s) => s.channel))];
 const alternates = { en: ROUTES.social.en, tr: ROUTES.social.tr };
 ---
-<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="social">
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="social">
   <PageHead title={L.h1} lead={L.lead} />
   {channels.map((c) => (
     <section class="band">

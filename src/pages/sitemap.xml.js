@@ -6,7 +6,7 @@ import legacy from "../data/legacy-sitemap.xml?raw";
 
 export function GET({ site }) {
   const abs = (p) => new URL(p, site).href;
-  const today = new Date().toISOString().slice(0, 10);
+  const updated = content.site.updated; // change it in src/data/site.json when page texts change
   const groups = [];
   for (const route of Object.values(ROUTES)) {
     if (route.needs && !content[route.needs].length) continue;
@@ -17,7 +17,7 @@ export function GET({ site }) {
   }
   const entry = (group, lang) => {
     const alt = LANGS.map((l) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${abs(group[l])}"/>`).join("\n");
-    return `  <url>\n    <loc>${abs(group[lang])}</loc>\n    <lastmod>${today}</lastmod>\n${alt}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${abs(group.en)}"/>\n  </url>`;
+    return `  <url>\n    <loc>${abs(group[lang])}</loc>\n    <lastmod>${updated}</lastmod>\n${alt}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${abs(group.en)}"/>\n  </url>`;
   };
   const brand = groups.flatMap((g) => LANGS.map((l) => entry(g, l)));
   const ownPaths = new Set(groups.flatMap((g) => LANGS.map((l) => abs(g[l]))));

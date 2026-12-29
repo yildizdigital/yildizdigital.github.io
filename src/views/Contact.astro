@@ -1,53 +1,64 @@
 ---
 import Base from "../layouts/Base.astro";
 import PageHead from "../components/PageHead.astro";
-import { t, href, ROUTES } from "../lib/i18n.js";
+import CompanyInfo from "../components/CompanyInfo.astro";
+import { href, ROUTES } from "../lib/i18n.js";
 import { content } from "../lib/content.js";
 
 const { lang } = Astro.props;
-const w = t(lang);
-const site = content.site;
-const mail = (subject) => `mailto:${site.email}?subject=${encodeURIComponent(subject)}`;
+const mails = content.site.emails;
 const L = {
   en: {
-    title: "Contact | Yildiz Digital",
+    title: "Contact: support, business and press | Yildiz Digital",
+    description: "Contact Yildiz Digital: player support, business and partnership requests, press questions and privacy requests, each with its own e-mail address.",
     h1: "Contact",
-    lead: "Support, press and collaboration requests all reach us at one address.",
+    lead: "Choose the subject that fits, so your message reaches the right place.",
     cards: [
-      { h: "Player support", p: "Tell us the game, your phone model and Android version, and what happened.", subject: "Support", cta: "Write about support" },
-      { h: "Collaboration and business", p: "Publishing, partnerships, licensing or a project idea: tell us briefly who you are and what you have in mind.", subject: "Collaboration", cta: "Write about a collaboration" },
-      { h: "Press", p: "Logos, pictures and facts are ready in our press kit. Write to us for interviews or review copies.", subject: "Press", cta: "Write to us as press", kit: "Open the press kit" },
+      { box: "support", h: "Player support", p: "Tell us the game, your phone model and Android version, and what happened. A screenshot helps.", subject: "Support" },
+      { box: "business", h: "Business and partnerships", p: "Publishing, licensing, advertising or a project idea: tell us briefly who you are and what you have in mind.", subject: "Business" },
+      { box: "press", h: "Press and creators", p: "Logos, pictures and facts are ready in our press kit. Write to us for interviews and reviews.", subject: "Press", more: ["press", "Open the press kit"] },
+      { box: "privacy", h: "Privacy and data requests", p: "Questions and requests about your personal data. We answer within 30 days at the latest.", subject: "Privacy request", more: ["privacy", "Read the privacy notice"] },
+      { box: "general", h: "Everything else", p: "General questions, suggestions and notices about content on this site.", subject: "Question" },
     ],
+    companyTitle: "Company information",
+    legal: "Legal information and policies",
   },
   tr: {
-    title: "İletişim | Yildiz Digital",
+    title: "İletişim: destek, iş birliği ve basın | Yildiz Digital",
+    description: "Yildiz Digital iletişim: oyuncu desteği, iş birliği teklifleri, basın soruları ve kişisel veri başvuruları için ayrı e-posta adresleri.",
     h1: "İletişim",
-    lead: "Destek, basın ve iş birliği taleplerinin hepsi tek adresten bize ulaşır.",
+    lead: "Konuna uyan adresi seç, mesajın doğru yere ulaşsın.",
     cards: [
-      { h: "Oyuncu desteği", p: "Oyunun adını, telefon modelini, Android sürümünü ve ne olduğunu yaz.", subject: "Destek", cta: "Destek için yaz" },
-      { h: "İş birliği ve iş teklifleri", p: "Yayıncılık, ortaklık, lisans ya da bir proje fikri: kim olduğunu ve ne düşündüğünü kısaca anlat.", subject: "İş birliği", cta: "İş birliği için yaz" },
-      { h: "Basın", p: "Logolar, görseller ve bilgiler basın kitimizde hazır. Röportaj ve inceleme talepleri için bize yaz.", subject: "Basın", cta: "Basın olarak yaz", kit: "Basın kitini aç" },
+      { box: "support", h: "Oyuncu desteği", p: "Oyunun adını, telefon modelini, Android sürümünü ve ne olduğunu yaz. Ekran görüntüsü işimizi kolaylaştırır.", subject: "Destek" },
+      { box: "business", h: "İş birliği ve iş teklifleri", p: "Yayıncılık, lisans, reklam ya da bir proje fikri: kim olduğunu ve ne düşündüğünü kısaca anlat.", subject: "İş birliği" },
+      { box: "press", h: "Basın ve içerik üreticileri", p: "Logolar, görseller ve bilgiler basın kitimizde hazır. Röportaj ve inceleme talepleri için bize yaz.", subject: "Basın", more: ["press", "Basın kitini aç"] },
+      { box: "privacy", h: "Gizlilik ve KVKK başvuruları", p: "Kişisel verilerinle ilgili soru ve başvurular. En geç 30 gün içinde yanıtlarız.", subject: "KVKK başvurusu", more: ["privacy", "Gizlilik metnini oku"] },
+      { box: "general", h: "Diğer konular", p: "Genel sorular, öneriler ve bu sitedeki içerikle ilgili bildirimler.", subject: "Soru" },
     ],
+    companyTitle: "Tanıtıcı bilgiler",
+    legal: "Yasal bilgiler ve politikalar",
   },
 }[lang];
 const alternates = { en: ROUTES.contact.en, tr: ROUTES.contact.tr };
 ---
-<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="contact">
-  <PageHead title={L.h1} lead={L.lead}>
-    <p class="big-mail"><a href={`mailto:${site.email}`}>{site.email}</a></p>
-  </PageHead>
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="contact">
+  <PageHead title={L.h1} lead={L.lead} />
   <section class="band">
-    <div class="wrap grid three">
+    <div class="wrap grid three contacts">
       {L.cards.map((c) => (
         <article class="card">
           <h2>{c.h}</h2>
           <p>{c.p}</p>
-          <p class="act">
-            <a class="button" href={mail(c.subject)}>{c.cta}</a>
-            {c.kit && <a class="button ghost" href={href("press", lang)}>{c.kit}</a>}
-          </p>
+          <p class="mail"><a href={`mailto:${mails[c.box]}?subject=${encodeURIComponent(c.subject)}`}>{mails[c.box]}</a></p>
+          {c.more && <p class="more"><a href={href(c.more[0], lang)}>{c.more[1]}</a></p>}
         </article>
       ))}
+    </div>
+  </section>
+  <section class="band soft" id="company">
+    <div class="wrap">
+      <div class="row-head"><h2>{L.companyTitle}</h2><a href={href("legal", lang)}>{L.legal}</a></div>
+      <CompanyInfo lang={lang} />
     </div>
   </section>
 </Base>

@@ -1,0 +1,76 @@
+---
+// Legal information: who runs the site, the policies, rights in the content and how to report a problem.
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import CompanyInfo from "../components/CompanyInfo.astro";
+import { t, href, ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const w = t(lang);
+const site = content.site;
+const L = {
+  en: {
+    title: "Legal information | Yildiz Digital",
+    description: "Legal information of Yildiz Digital: who runs this site, hosting provider, privacy and cookie notice, terms of our games, copyright and how to report content.",
+    h1: "Legal information",
+    lead: "Who runs this site, our policies and the rights in our work.",
+    companyTitle: "Company information",
+    policiesTitle: "Policies",
+    sections: [
+      { h: "Copyright", p: ["Unless stated otherwise, the games, films, pictures, characters, texts and logos on this site belong to Yildiz Digital. You may link to our pages and share our videos freely. For news and reviews you may use the files in the press kit under the conditions written there. Please ask us before any other use."] },
+      { h: "Other companies' marks", p: ["Google Play, Android and YouTube are trademarks of Google LLC. TikTok, Instagram and other names belong to their owners. Mentioning them does not mean that they sponsor or endorse us."] },
+      { h: "Information on this site", p: ["We take care to keep this site correct and current. Release dates and features of products that are not out yet are plans and may change. We do not control the content of the outside pages we link to."] },
+    ],
+    reportTitle: "Report content or a security problem",
+    report: "If you think something on this site infringes your rights, or you have found a security problem, write to us with the page address and a short explanation:",
+  },
+  tr: {
+    title: "Yasal bilgiler | Yildiz Digital",
+    description: "Yildiz Digital yasal bilgiler: siteyi kim işletir, yer sağlayıcı, gizlilik ve çerez metni, oyunlarımızın kullanım şartları, telif hakkı ve içerik bildirimi.",
+    h1: "Yasal bilgiler",
+    lead: "Siteyi kim işletiyor, politikalarımız ve eserlerimiz üzerindeki haklar.",
+    companyTitle: "Tanıtıcı bilgiler",
+    policiesTitle: "Politikalar",
+    sections: [
+      { h: "Telif hakkı", p: ["Aksi yazılmadıkça bu sitedeki oyunlar, filmler, görseller, karakterler, metinler ve logolar Yildiz Digital'e aittir. Sayfalarımıza bağlantı verebilir, videolarımızı serbestçe paylaşabilirsin. Haber ve incelemelerde basın kitindeki dosyaları orada yazan koşullarla kullanabilirsin. Diğer kullanımlar için lütfen önce bize sor."] },
+      { h: "Başka şirketlerin markaları", p: ["Google Play, Android ve YouTube, Google LLC'nin ticari markalarıdır. TikTok, Instagram ve diğer adlar sahiplerine aittir. Bu adların geçmesi, o şirketlerin bizi desteklediği veya onayladığı anlamına gelmez."] },
+      { h: "Sitedeki bilgiler", p: ["Bu siteyi doğru ve güncel tutmaya özen gösteririz. Henüz çıkmamış ürünlerin tarih ve özellikleri plandır, değişebilir. Bağlantı verdiğimiz dış sayfaların içeriğini biz belirlemeyiz."] },
+    ],
+    reportTitle: "İçerik veya güvenlik sorunu bildir",
+    report: "Bu sitedeki bir içeriğin hakkını ihlal ettiğini düşünüyorsan ya da bir güvenlik sorunu bulduysan sayfa adresini ve kısa bir açıklamayı bize yaz:",
+  },
+}[lang];
+const alternates = { en: ROUTES.legal.en, tr: ROUTES.legal.tr };
+const games = content.games.filter((g) => g.legal);
+---
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="legal">
+  <PageHead title={L.h1} lead={L.lead} />
+  <section class="band">
+    <div class="wrap split">
+      <div class="prose text">
+        {L.sections.map((s) => <><h2>{s.h}</h2>{s.p.map((p) => <p>{p}</p>)}</>)}
+        <h2>{L.reportTitle}</h2>
+        <p>{L.report} <a href={`mailto:${site.emails.general}`}>{site.emails.general}</a></p>
+      </div>
+      <div>
+        <h2>{L.policiesTitle}</h2>
+        <ul class="policy-list">
+          <li><a href={href("privacy", lang)}>{w.nav.privacy}</a></li>
+          {games.map((g) => (
+            <>
+              <li><a href={g.legal.privacy[lang]}>{w.privacyOf(g.shortName)}</a></li>
+              <li><a href={g.legal.terms[lang]}>{w.termsOf(g.shortName)}</a></li>
+            </>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="band soft" id="company">
+    <div class="wrap">
+      <h2>{L.companyTitle}</h2>
+      <CompanyInfo lang={lang} />
+    </div>
+  </section>
+</Base>

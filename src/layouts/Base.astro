@@ -2,6 +2,7 @@
 // Shared frame for every brand page: head tags, header with menu and language switch, footer.
 import { LANGS, ROUTES, t, href } from "../lib/i18n.js";
 import { content } from "../lib/content.js";
+import { pageGraph } from "../lib/seo.js";
 import Icon from "../components/Icon.astro";
 
 const { lang, title, description, alternates, image, jsonld, current, noindex = false } = Astro.props;
@@ -13,7 +14,7 @@ const shareImage = abs(image ?? site.shareImage);
 const menu = Object.entries(ROUTES)
   .filter(([, r]) => r.menu && (!r.needs || content[r.needs].length))
   .sort((a, b) => a[1].menu - b[1].menu);
-const firstGame = content.games[0];
+const graph = noindex ? null : pageGraph({ abs, lang, current, title, description, canonical, extra: jsonld });
 ---
 <!DOCTYPE html>
 <html lang={lang}>
@@ -34,15 +35,17 @@ const firstGame = content.games[0];
 <meta property="og:url" content={canonical}>
 <meta property="og:image" content={shareImage}>
 <meta property="og:image:alt" content={title}>
-{!image && <><meta property="og:image:width" content="1200"><meta property="og:image:height" content="464"></>}
+{!image && <><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"></>}
 <meta property="og:locale" content={lang === "tr" ? "tr_TR" : "en_US"}>
+{!noindex && <meta property="og:locale:alternate" content={lang === "tr" ? "en_US" : "tr_TR"}>}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#17213F">
-{noindex && <meta name="robots" content="noindex">}
+<meta name="robots" content={noindex ? "noindex" : "index, follow, max-image-preview:large"}>
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="preload" href="/assets/fonts/baloo2-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/poppins.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/brand.css">
-{jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+{graph && <script type="application/ld+json" set:html={JSON.stringify(graph)} />}
 </head>
 <body>
 <a class="skip" href="#main">{w.skip}</a>
@@ -96,6 +99,8 @@ const firstGame = content.games[0];
     <div>
       <h2>{w.footerLegal}</h2>
       <ul>
+        <li><a href={href("privacy", lang)}>{w.nav.privacy}</a></li>
+        <li><a href={href("legal", lang)}>{w.nav.legal}</a></li>
         {content.games.filter((g) => g.legal).map((g) => (
           <>
             <li><a href={g.legal.privacy[lang]}>{w.privacyOf(g.shortName)}</a></li>

@@ -20,6 +20,7 @@ mustKeep.push(
   "/catmouse/test/", "/catmouse/test/en.html", "/app-ads.txt", "/robots.txt", "/sitemap.xml", "/404.html",
   "/favicon.ico", "/.nojekyll", "/googlec320c03615477aa6.html", "/9eb66bec88f2b611208f97a698b92d16.txt",
   "/assets/logo-dark.svg", "/assets/logo-light.svg", "/assets/og-home.jpg", "/assets/catmouse/og.jpg",
+  "/assets/logo-512.png", "/.well-known/security.txt",
 );
 for (const path of mustKeep) if (!(await exists(fileFor(path)))) problems.push(`missing old address ${path}`);
 const ads = await readFile(join(DIST, "app-ads.txt"), "utf8").catch(() => "");
@@ -39,6 +40,8 @@ const pages = (await walk(DIST)).filter((f) => f.endsWith(".html"));
 let links = 0;
 for (const page of pages) {
   const html = await readFile(page, "utf8");
+  // Only the company addresses in src/data/site.json are shown; the Gmail box behind them stays private.
+  if (/@gmail\.com/i.test(html)) problems.push(`${page.replace(DIST, "")} shows a gmail.com address; use an @yildizdigital.net address`);
   const refs = [...html.matchAll(/(?:href|src|content)="(\/[^"#?]*)/g)].map((m) => m[1]).filter((r) => !r.startsWith("//"));
   // Full addresses of this site (canonical, language links, share images) must point to real files too.
   const self = (process.env.SITE_URL || "https://yildizdigital.net").replace(/\/$/, "");

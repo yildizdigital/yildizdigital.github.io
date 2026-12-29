@@ -1,0 +1,85 @@
+---
+// Privacy and cookie notice of this web site. The games have their own privacy policies.
+// If anything is added to the site that collects data (statistics, a form, a chat, adverts),
+// this text must change first, and a consent box is needed before any non-essential cookie.
+import Base from "../layouts/Base.astro";
+import PageHead from "../components/PageHead.astro";
+import { ROUTES } from "../lib/i18n.js";
+import { content } from "../lib/content.js";
+
+const { lang } = Astro.props;
+const site = content.site;
+const mail = site.emails.privacy;
+const L = {
+  en: {
+    title: "Privacy and cookies | Yildiz Digital",
+    description: "Privacy and cookie notice of yildizdigital.net: this site sets no cookies and uses no analytics or advertising. What our service providers process and your rights.",
+    h1: "Privacy and cookies",
+    lead: "This notice covers the website yildizdigital.net and the e-mails you send us.",
+    date: "Last updated: 29 December 2026",
+    shortTitle: "In short",
+    short: [
+      "This site sets no cookies and stores nothing in your browser. That is why you see no cookie banner.",
+      "It has no analytics, advertising or tracking code, no sign-up and no forms.",
+      "If you write to us, we use your address and message only to answer you.",
+    ],
+    sections: [
+      { h: "1. Who is responsible", p: ["Yildiz Digital is the name used by an individual developer in Türkiye, who decides how the data described here is used."] },
+      { h: "2. When you visit the site", p: ["The site is hosted on GitHub Pages. GitHub, Inc. logs and stores visitors' IP addresses for security purposes. We do not have access to these logs.", "Fonts, pictures and scripts are served from our own site, so opening a page does not contact any other company."] },
+      { h: "3. Cookies", p: ["We use no cookies of any kind: neither necessary, nor statistical, nor advertising cookies. If this ever changes, we will update this notice first and ask for your permission before using any cookie that is not strictly necessary."] },
+      { h: "4. Videos and outside links", p: ["Video pictures on this site are ours. The YouTube player is loaded only when you press play, in YouTube's privacy-enhanced mode. From then on Google receives your IP address and may store information in your browser under its own rules.", "Links to Google Play, YouTube, TikTok and Instagram open those services, which have their own privacy policies."] },
+      { h: "5. When you e-mail us", p: ["We process your e-mail address, your name if you give it, and what you write, in order to answer you. The legal basis is our legitimate interest in answering messages and, for requests about personal data, our legal obligation.", "Messages to our yildizdigital.net addresses are forwarded by Cloudflare, Inc. and arrive in a mailbox at Google (Gmail). We delete them within 12 months at the latest, unless the law requires us to keep them longer. Please do not send health, identity card or bank details."] },
+      { h: "6. Sharing and transfer abroad", p: ["We do not sell personal data and share it with no one except the service providers named here: GitHub, Cloudflare and Google. They may process data on servers outside Türkiye and outside your own country."] },
+      { h: "7. Your rights", p: ["Under Article 11 of the Turkish Personal Data Protection Law (KVKK) and, where it applies, the GDPR, you may ask whether we process your data, ask for information, correction or deletion, object to the processing and withdraw a consent. We answer within 30 days at the latest and free of charge, unless the law allows a fee.", "You may also complain to the Personal Data Protection Authority in Türkiye or to the authority in your own country."] },
+    ],
+    write: "Write to",
+    gamesTitle: "Our games",
+    games: "Each game has its own privacy policy:",
+  },
+  tr: {
+    title: "Gizlilik ve çerezler | Yildiz Digital",
+    description: "yildizdigital.net gizlilik ve çerez aydınlatma metni: bu site çerez, istatistik veya reklam kodu kullanmaz. Hizmet sağlayıcılar neyi işler, KVKK hakların neler.",
+    h1: "Gizlilik ve çerezler",
+    lead: "Bu aydınlatma metni yildizdigital.net sitesini ve bize gönderdiğin e-postaları kapsar.",
+    date: "Son güncelleme: 29 Aralık 2026",
+    shortTitle: "Kısaca",
+    short: [
+      "Bu site çerez kullanmaz ve tarayıcına hiçbir şey kaydetmez. Çerez uyarısı görmemenin nedeni budur.",
+      "İstatistik, reklam veya takip kodu, üyelik ve form yoktur.",
+      "Bize yazarsan adresini ve mesajını yalnızca sana yanıt vermek için kullanırız.",
+    ],
+    sections: [
+      { h: "1. Veri sorumlusu", p: ["Yildiz Digital, Türkiye'de çalışan bireysel bir geliştiricinin kullandığı addır. Burada anlatılan verilerin nasıl kullanılacağına bu geliştirici karar verir."] },
+      { h: "2. Siteyi ziyaret ettiğinde", p: ["Site GitHub Pages üzerinde barınır. GitHub, Inc. ziyaretçilerin IP adresini güvenlik amacıyla kaydeder ve saklar. Bu kayıtlara bizim erişimimiz yoktur.", "Yazı tipleri, görseller ve kodlar kendi sitemizden gelir; bir sayfayı açmak başka bir şirkete bağlanmaz."] },
+      { h: "3. Çerezler", p: ["Zorunlu, istatistik veya reklam amaçlı hiçbir çerez kullanmıyoruz. Bu değişirse önce bu metni günceller, zorunlu olmayan bir çerezi kullanmadan önce iznini isteriz."] },
+      { h: "4. Videolar ve dış bağlantılar", p: ["Sitedeki video görselleri bize aittir. YouTube oynatıcısı yalnızca oynat düğmesine bastığında, YouTube'un gizliliği artırılmış modunda yüklenir. O andan sonra Google IP adresini alır ve kendi kurallarına göre tarayıcına bilgi kaydedebilir.", "Google Play, YouTube, TikTok ve Instagram bağlantıları o hizmetleri açar; her birinin kendi gizlilik politikası vardır."] },
+      { h: "5. Bize e-posta yazdığında", p: ["E-posta adresini, verdiysen adını ve yazdıklarını sana yanıt vermek için işleriz. Hukuki sebep, gelen mesajları yanıtlamadaki meşru menfaatimiz; kişisel veri başvurularında ise hukuki yükümlülüğümüzdür.", "yildizdigital.net adreslerimize gelen iletileri Cloudflare, Inc. yönlendirir ve iletiler Google'daki (Gmail) posta kutumuza düşer. Yasa daha uzun saklamayı gerektirmedikçe en geç 12 ay içinde sileriz. Lütfen sağlık, kimlik veya banka bilgisi gönderme."] },
+      { h: "6. Paylaşım ve yurt dışına aktarım", p: ["Kişisel verileri satmayız ve burada adı geçen hizmet sağlayıcılar dışında kimseyle paylaşmayız: GitHub, Cloudflare ve Google. Bu şirketler verileri Türkiye dışındaki sunucularda işleyebilir."] },
+      { h: "7. Hakların", p: ["KVKK'nın 11. maddesi ve yaşadığın yerde geçerliyse GDPR uyarınca verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltme ve silme isteme, işlemeye itiraz etme ve verdiğin izni geri alma hakkın vardır. Başvurunu en geç 30 gün içinde, yasanın ücret öngördüğü durumlar dışında ücretsiz yanıtlarız.", "Ayrıca Kişisel Verileri Koruma Kurulu'na veya yaşadığın ülkedeki kuruma şikâyette bulunabilirsin."] },
+    ],
+    write: "Başvuru adresi:",
+    gamesTitle: "Oyunlarımız",
+    games: "Her oyunun kendi gizlilik politikası vardır:",
+  },
+}[lang];
+const alternates = { en: ROUTES.privacy.en, tr: ROUTES.privacy.tr };
+const games = content.games.filter((g) => g.legal);
+---
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="privacy">
+  <PageHead title={L.h1} lead={L.lead} />
+  <section class="band">
+    <div class="wrap"><div class="prose text">
+      <p class="note">{L.date}</p>
+      <h2>{L.shortTitle}</h2>
+      <ul>{L.short.map((s) => <li>{s}</li>)}</ul>
+      {L.sections.map((s) => <><h2>{s.h}</h2>{s.p.map((p) => <p>{p}</p>)}</>)}
+      <p>{L.write} <a href={`mailto:${mail}`}>{mail}</a></p>
+      {games.length > 0 && (
+        <>
+          <h2>{L.gamesTitle}</h2>
+          <p>{L.games} {games.map((g) => <a href={g.legal.privacy[lang]}>{g.shortName}</a>)}</p>
+        </>
+      )}
+    </div></div>
+  </section>
+</Base>

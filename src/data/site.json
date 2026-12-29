@@ -1,6 +1,19 @@
 {
   "name": "Yildiz Digital",
-  "email": "yildizdigital.tr@gmail.com",
+  "email": "info@yildizdigital.net",
+  "emails": {
+    "general": "info@yildizdigital.net",
+    "support": "support@yildizdigital.net",
+    "business": "business@yildizdigital.net",
+    "press": "press@yildizdigital.net",
+    "privacy": "privacy@yildizdigital.net"
+  },
+  "company": {
+    "owner": "",
+    "residence": "",
+    "phone": ""
+  },
+  "updated": "2026-12-29",
   "founded": "2026",
   "copyrightYear": "2026",
   "logoOnDark": "/assets/logo-dark.svg",

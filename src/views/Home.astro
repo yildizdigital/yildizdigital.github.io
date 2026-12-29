@@ -29,7 +29,7 @@ const L = {
     videoTitle: "Latest videos",
     socialTitle: "Follow us",
     talkTitle: "Have an idea, a question or a collaboration in mind?",
-    talkText: "Players, press and partners all reach us at the same address.",
+    talkText: "Player support, business, press and privacy requests each have their own address.",
   },
   tr: {
     title: "Yildiz Digital | Oyunlar, uygulamalar ve animasyon",
@@ -49,39 +49,15 @@ const L = {
     videoTitle: "Son videolar",
     socialTitle: "Bizi takip et",
     talkTitle: "Bir fikrin, sorun ya da iş birliği teklifin mi var?",
-    talkText: "Oyuncular, basın ve iş ortakları aynı adresten bize ulaşır.",
+    talkText: "Oyuncu desteği, iş birliği, basın ve gizlilik talepleri için ayrı adreslerimiz var.",
   },
 }[lang];
 
 const alternates = { en: ROUTES.home.en, tr: ROUTES.home.tr };
-const abs = (p) => new URL(p, Astro.site).href;
-const jsonld = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": abs("/#organization"),
-      name: site.name,
-      url: abs("/"),
-      logo: abs("/assets/apple-touch-icon.png"),
-      email: site.email,
-      foundingDate: site.founded,
-      sameAs: content.social.map((s) => s.url),
-    },
-    {
-      "@type": "WebSite",
-      "@id": abs("/#website"),
-      name: site.name,
-      url: abs("/"),
-      inLanguage: ["en", "tr"],
-      publisher: { "@id": abs("/#organization") },
-    },
-  ],
-};
 const hasApps = content.apps.length > 0;
 const videos = content.videos.filter((v) => v.kind === "trailer").slice(0, 2);
 ---
-<Base lang={lang} title={L.title} description={L.description} alternates={alternates} jsonld={jsonld} current="home">
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="home">
   <section class="hero">
     <svg class="sky" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       {[[60,60,2.4],[210,330,1.6],[420,40,2],[560,380,1.6],[700,90,1.4],[860,30,2.4],[1000,360,2],[1140,120,1.6],[330,190,1.2],[980,210,1.2],[1180,30,1.4],[20,300,1.6]].map(([x, y, r]) => <circle cx={x} cy={y} r={r} />)}

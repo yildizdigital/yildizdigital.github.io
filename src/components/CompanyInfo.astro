@@ -1,0 +1,33 @@
+---
+// Who runs the site and who hosts it. Shown under Contact and on the legal page.
+// Owner name, place and phone appear only when they are filled in src/data/site.json ("company").
+import { content } from "../lib/content.js";
+const { lang } = Astro.props;
+const site = content.site;
+const c = site.company ?? {};
+const host = Astro.site.host;
+const L = {
+  en: {
+    brand: "Name", owner: "Owner", residence: "Place of residence", phone: "Phone", type: "Run by", typeText: "An individual developer in Türkiye, under the name Yildiz Digital",
+    web: "Website", mail: "E-mail", hosting: "Hosting provider", hostingText: "GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA",
+    dns: "Domain, DNS and e-mail forwarding", dnsText: "Cloudflare, Inc., USA",
+  },
+  tr: {
+    brand: "Ad", owner: "Sahibi", residence: "Yerleşim yeri", phone: "Telefon", type: "İşleten", typeText: "Türkiye'de, Yildiz Digital adıyla çalışan bireysel geliştirici",
+    web: "Web sitesi", mail: "E-posta", hosting: "Yer sağlayıcı", hostingText: "GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, ABD",
+    dns: "Alan adı, DNS ve e-posta yönlendirme", dnsText: "Cloudflare, Inc., ABD",
+  },
+}[lang];
+---
+<div class="facts-box company">
+  <dl>
+    <dt>{L.brand}</dt><dd>{site.name}</dd>
+    {c.owner ? <><dt>{L.owner}</dt><dd>{c.owner}</dd></> : <><dt>{L.type}</dt><dd>{L.typeText}</dd></>}
+    {c.residence && <><dt>{L.residence}</dt><dd>{c.residence}</dd></>}
+    {c.phone && <><dt>{L.phone}</dt><dd><a href={`tel:${c.phone.replace(/[^+\d]/g, "")}`}>{c.phone}</a></dd></>}
+    <dt>{L.mail}</dt><dd><a href={`mailto:${site.emails.general}`}>{site.emails.general}</a></dd>
+    <dt>{L.web}</dt><dd>{host}</dd>
+    <dt>{L.hosting}</dt><dd>{L.hostingText}</dd>
+    <dt>{L.dns}</dt><dd>{L.dnsText}</dd>
+  </dl>
+</div>

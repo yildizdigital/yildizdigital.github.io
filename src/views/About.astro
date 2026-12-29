@@ -8,7 +8,8 @@ const { lang } = Astro.props;
 const site = content.site;
 const L = {
   en: {
-    title: "About us | Yildiz Digital",
+    title: "About us: digital studio from Türkiye | Yildiz Digital",
+    description: "Yildiz Digital is a digital studio from Türkiye, founded in 2026. Our vision, how we make games, apps and animation, and who owns the work.",
     h1: "About Yildiz Digital",
     lead: "A digital studio from Türkiye, founded in 2026.",
     visionTitle: "Our vision",
@@ -30,7 +31,8 @@ const L = {
     contact: "Contact",
   },
   tr: {
-    title: "Hakkımızda | Yildiz Digital",
+    title: "Hakkımızda: Türkiye'den dijital stüdyo | Yildiz Digital",
+    description: "Yildiz Digital, 2026'da kurulmuş, Türkiye'den bir dijital stüdyo. Vizyonumuz, oyun, uygulama ve animasyonları nasıl ürettiğimiz ve eserlerin sahibi.",
     h1: "Yildiz Digital hakkında",
     lead: "Türkiye'den, 2026'da kurulmuş bir dijital stüdyo.",
     visionTitle: "Vizyonumuz",
@@ -54,7 +56,7 @@ const L = {
 }[lang];
 const alternates = { en: ROUTES.about.en, tr: ROUTES.about.tr };
 ---
-<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="about">
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="about">
   <PageHead title={L.h1} lead={L.lead} />
   <section class="band">
     <div class="wrap split">

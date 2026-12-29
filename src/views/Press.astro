@@ -10,7 +10,8 @@ const site = content.site;
 const game = content.games[0];
 const L = {
   en: {
-    title: "Press kit | Yildiz Digital",
+    title: "Press kit: logos, pictures and facts | Yildiz Digital",
+    description: "Press kit of Yildiz Digital and CatMouse: logos, key art, screenshots, fact sheet and press contact. Free to use in news and reviews.",
     h1: "Press kit",
     lead: "Logos, pictures and short descriptions you may use when writing about Yildiz Digital and our games.",
     aboutTitle: "Yildiz Digital in short",
@@ -40,7 +41,8 @@ const L = {
     shotNote: "8 screenshots, 1280 × 720, in English. Each language page of CatMouse uses screenshots in its own language.",
   },
   tr: {
-    title: "Basın kiti | Yildiz Digital",
+    title: "Basın kiti: logo, görsel ve bilgiler | Yildiz Digital",
+    description: "Yildiz Digital ve CatMouse basın kiti: logolar, ana görsel, ekran görüntüleri, bilgi kartı ve basın iletişim adresi. Haber ve incelemelerde kullanılabilir.",
     h1: "Basın kiti",
     lead: "Yildiz Digital ve oyunlarımız hakkında yazarken kullanabileceğin logolar, görseller ve kısa tanıtım metinleri.",
     aboutTitle: "Kısaca Yildiz Digital",
@@ -75,7 +77,7 @@ const trailers = content.videos.filter((v) => v.project === game?.slug);
 
 const alternates = { en: ROUTES.press.en, tr: ROUTES.press.tr };
 ---
-<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="press">
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="press">
   <PageHead title={L.h1} lead={L.lead} />
   <section class="band">
     <div class="wrap split">
@@ -84,7 +86,7 @@ const alternates = { en: ROUTES.press.en, tr: ROUTES.press.tr };
         <p>{L.about}</p>
         <h2>{L.useTitle}</h2>
         <p>{L.use}</p>
-        <p>{L.ask} <a href={`mailto:${site.email}?subject=Press`}>{site.email}</a></p>
+        <p>{L.ask} <a href={`mailto:${site.emails.press}?subject=Press`}>{site.emails.press}</a></p>
       </div>
       <div>
         <h2>{L.logosTitle}</h2>

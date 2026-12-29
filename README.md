@@ -26,6 +26,12 @@ CatMouse sayfaları (`public/catmouse/`) ve yasal metinler elle yazılmış eski
 
 Eksik bilgi olan bir kayıt sitenin üretilmesini durdurur ve hangi dosyada neyin eksik olduğunu yazar.
 
+## E-posta adresleri ve yasal bilgiler
+
+Sitede görünen adresler `src/data/site.json` içindedir: `info@`, `support@`, `business@`, `press@` ve `privacy@yildizdigital.net`. Hepsi Cloudflare Email Routing ile posta kutusuna yönlendirilir. Kontrol betiği, sayfalarda gmail.com adresi görürse yayını durdurur.
+
+`company` alanındaki ad, yerleşim yeri ve telefon boşken sitede görünmez; doldurulunca İletişim ve Yasal bilgiler sayfalarına kendiliğinden gelir. Siteye istatistik, form veya reklam eklenecekse önce `src/views/Privacy.astro` metni güncellenir. Sayfa metinleri değişince `updated` tarihi de değiştirilir.
+
 ## Yerelde çalıştırmak
 
 ```

@@ -8,13 +8,13 @@ import { content } from "../lib/content.js";
 const { lang } = Astro.props;
 const w = t(lang);
 const L = {
-  en: { title: "Videos and animation | Yildiz Digital", h1: "Videos and animation", lead: "Trailers, short films and animation we produce. Videos load from YouTube only when you press play." },
-  tr: { title: "Videolar ve animasyonlar | Yildiz Digital", h1: "Videolar ve animasyonlar", lead: "Ürettiğimiz tanıtım filmleri, kısa filmler ve animasyonlar. Videolar yalnızca oynat düğmesine bastığında YouTube'dan yüklenir." },
+  en: { title: "Videos and animation | Yildiz Digital", description: "Watch the trailers, short films and animation of Yildiz Digital, including the official CatMouse trailer in English and Turkish.", h1: "Videos and animation", lead: "Trailers, short films and animation we produce. Videos load from YouTube only when you press play." },
+  tr: { title: "Videolar ve animasyonlar | Yildiz Digital", description: "Yildiz Digital'in tanıtım filmlerini, kısa filmlerini ve animasyonlarını izle. CatMouse tanıtım filmi Türkçe ve İngilizce burada.", h1: "Videolar ve animasyonlar", lead: "Ürettiğimiz tanıtım filmleri, kısa filmler ve animasyonlar. Videolar yalnızca oynat düğmesine bastığında YouTube'dan yüklenir." },
 }[lang];
 const kinds = [...new Set(content.videos.map((v) => v.kind))];
 const alternates = { en: ROUTES.videos.en, tr: ROUTES.videos.tr };
 ---
-<Base lang={lang} title={L.title} description={L.lead} alternates={alternates} current="videos">
+<Base lang={lang} title={L.title} description={L.description} alternates={alternates} current="videos">
   <PageHead title={L.h1} lead={L.lead} />
   <section class="band">
     <div class="wrap">

@@ -16,6 +16,8 @@ export const ROUTES = {
   about: { en: "/about/", tr: "/tr/hakkimizda/", menu: 6 },
   press: { en: "/press/", tr: "/tr/basin/", menu: 7 },
   contact: { en: "/contact/", tr: "/tr/iletisim/", menu: 8 },
+  privacy: { en: "/privacy/", tr: "/tr/gizlilik/" },
+  legal: { en: "/legal/", tr: "/tr/yasal-bilgiler/" },
 };
 
 export const WORDS = {
@@ -33,6 +35,8 @@ export const WORDS = {
       about: "About us",
       contact: "Contact",
       press: "Press kit",
+      privacy: "Privacy and cookies",
+      legal: "Legal information",
     },
     langPick: "Language",
     mobileMenu: "Site menu",
@@ -85,6 +89,8 @@ export const WORDS = {
       about: "Hakkımızda",
       contact: "İletişim",
       press: "Basın kiti",
+      privacy: "Gizlilik ve çerezler",
+      legal: "Yasal bilgiler",
     },
     langPick: "Dil",
     mobileMenu: "Site menüsü",
