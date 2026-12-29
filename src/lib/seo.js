@@ -17,8 +17,8 @@ export function pageGraph({ abs, lang, current, title, description, canonical, e
     name: site.name,
     url: abs("/"),
     description: lang === "tr"
-      ? "Mobil oyunlar, uygulamalar, videolar ve animasyonlar üreten, Türkiye'den bir dijital stüdyo."
-      : "A digital studio from Türkiye that makes mobile games, apps, videos and animation.",
+      ? "Mobil oyunlar, uygulamalar, animasyonlar ve yapay zekâ projeleri geliştiren, Türkiye'den bir dijital stüdyo."
+      : "A digital studio from Türkiye that makes mobile games, apps, animation and AI projects.",
     logo: { "@type": "ImageObject", url: abs("/assets/logo-512.png"), width: 512, height: 512 },
     image: abs(site.shareImage),
     email: site.emails.general,

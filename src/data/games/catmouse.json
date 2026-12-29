@@ -82,8 +82,8 @@
   ],
   "press": {
     "genre": {
-      "en": "Cat and mouse chase, light puzzles",
-      "tr": "Kedi fare kovalamaca, hafif bulmacalar"
+      "en": "Cat and mouse game, light puzzles",
+      "tr": "Kedi fare oyunu, hafif bulmacalar"
     },
     "price": {
       "en": "Free, with optional in-app purchases",
@@ -103,8 +103,8 @@
       "tr": "Ocak 2027'de Google Play'de (planlanan; şu an kapalı testte)"
     },
     "long": {
-      "en": "CatMouse is a cat and mouse chase for Android. You play a chubby orange cat who pounces on sneaky mice, builds combos and collects coins, while a dog with a very good nose patrols the level. Hide in bushes, sneak past danger and solve small puzzles with keys, gates and crates.\n\nAcross 5 worlds and 50 levels you raise a family of 10 cats, dress them in hats, glasses and costumes, take photos in the photo studio and play eight cat mini-games. Daily and weekly goals give a fresh reason to come back. Levels can be played offline, and the game is available in 11 languages.",
-      "tr": "CatMouse, Android için bir kedi fare kovalamaca oyunudur. Kurnaz farelerin üzerine atlayan, kombo yapan ve jeton toplayan tombul turuncu bir kediyi yönetirsin; bu sırada burnu iyi koku alan bir köpek bölümü dolaşır. Çalılara saklan, tehlikenin yanından sessizce geç; anahtar, kapı ve kasalarla küçük bulmacaları çöz.\n\n5 dünya ve 50 bölüm boyunca 10 kediden oluşan bir aile büyütür, onlara şapka, gözlük ve kostüm giydirir, fotoğraf stüdyosunda fotoğraf çeker ve sekiz kedi mini oyunu oynarsın. Günlük ve haftalık görevler her gün dönmek için yeni bir sebep verir. Bölümler internetsiz oynanabilir ve oyun 11 dilde sunulur."
+      "en": "CatMouse is a 3D cat and mouse game for Android. You play a chubby orange cat who pounces on sneaky mice, builds combos and collects coins, while a dog with a very good nose patrols the level. Hide in bushes, sneak past danger and solve small puzzles with keys, gates and crates.\n\nAcross 5 worlds and 50 levels you raise a family of 10 cats, dress them in hats, glasses and costumes, take photos in the photo studio and play eight cat mini-games. Daily and weekly goals give a fresh reason to come back. Levels can be played offline, and the game is available in 11 languages.",
+      "tr": "CatMouse, Android için üç boyutlu bir kedi fare oyunudur. Kurnaz farelerin üzerine atlayan, kombo yapan ve jeton toplayan tombul turuncu bir kediyi yönetirsin; bu sırada burnu iyi koku alan bir köpek bölümü dolaşır. Çalılara saklan, tehlikenin yanından sessizce geç; anahtar, kapı ve kasalarla küçük bulmacaları çöz.\n\n5 dünya ve 50 bölüm boyunca 10 kediden oluşan bir aile büyütür, onlara şapka, gözlük ve kostüm giydirir, fotoğraf stüdyosunda fotoğraf çeker ve sekiz kedi mini oyunu oynarsın. Günlük ve haftalık görevler her gün dönmek için yeni bir sebep verir. Bölümler internetsiz oynanabilir ve oyun 11 dilde sunulur."
     }
   }
 }

@@ -18,5 +18,6 @@
   "copyrightYear": "2026",
   "logoOnDark": "/assets/logo-dark.svg",
   "logoOnLight": "/assets/logo-light.svg",
-  "shareImage": "/assets/og-home.jpg"
+  "shareImage": "/assets/og-home.jpg",
+  "shareImageTr": "/assets/og-home-tr.jpg"
 }

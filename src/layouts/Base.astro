@@ -10,7 +10,7 @@ const w = t(lang);
 const site = content.site;
 const abs = (path) => new URL(path, Astro.site).href;
 const canonical = abs(alternates[lang]);
-const shareImage = abs(image ?? site.shareImage);
+const shareImage = abs(image ?? (lang === "tr" ? site.shareImageTr : site.shareImage));
 const menu = Object.entries(ROUTES)
   .filter(([, r]) => r.menu && (!r.needs || content[r.needs].length))
   .sort((a, b) => a[1].menu - b[1].menu);
