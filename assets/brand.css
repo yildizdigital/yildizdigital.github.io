@@ -291,3 +291,20 @@ p{margin:0 0 1em}
 .swatches{list-style:none;margin:0 0 1rem;padding:0;display:flex;flex-wrap:wrap;gap:.75rem 1.25rem}
 .swatches li{display:flex;align-items:center;gap:.5rem;font-size:.95rem}
 .swatches span{width:34px;height:34px;border-radius:10px;border:1px solid var(--line);flex:none}
+
+/* Contact addresses, company information and legal texts */
+.card .mail{margin:auto 0 0;padding-top:.35rem;font-weight:600;font-size:1.02rem;overflow-wrap:anywhere}
+.card .mail a,.card .more a,.text a,.policy-list a{color:var(--navy);text-decoration-color:var(--star);text-decoration-thickness:2px;text-underline-offset:.25em}
+.card .more{margin:.45rem 0 0;font-size:.95rem}
+.contacts{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.contacts .card{grid-column:span 2}
+.contacts .card:nth-child(n+4){grid-column:span 3}
+@media (max-width:900px){.contacts{grid-template-columns:1fr!important}.contacts .card,.contacts .card:nth-child(n+4){grid-column:auto}}
+.facts-box.company{background:var(--paper)}
+.company dl{gap:.6rem 1.5rem}
+.text>h2:first-child{margin-top:0}
+.text h2{font-size:1.25rem;margin-top:1.5rem}
+.text ul{padding-left:1.2rem;margin:0 0 1em}
+.text li{margin:.3rem 0}
+.policy-list{list-style:none;margin:0 0 1.5rem;padding:0;display:grid;gap:.5rem}
+@media (max-width:560px){.company dl{grid-template-columns:1fr;gap:.1rem}.company dd{margin-bottom:.6rem}}
