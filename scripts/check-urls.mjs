@@ -17,7 +17,7 @@ const fileFor = (path) => {
 const legacy = await readFile("src/data/legacy-sitemap.xml", "utf8");
 const mustKeep = [...legacy.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(/^https:\/\/[^/]+/, ""));
 mustKeep.push(
-  "/catmouse/test/", "/catmouse/test/en.html", "/app-ads.txt", "/robots.txt", "/sitemap.xml", "/404.html",
+  "/catmouse/test/", "/catmouse/test/en.html", ...["de", "es", "pt-br", "fr", "id", "vi", "hi", "ja", "ko"].map((l) => `/catmouse/test/${l}.html`), "/app-ads.txt", "/robots.txt", "/sitemap.xml", "/404.html",
   "/favicon.ico", "/.nojekyll", "/googlec320c03615477aa6.html", "/9eb66bec88f2b611208f97a698b92d16.txt",
   "/assets/logo-dark.svg", "/assets/logo-light.svg", "/assets/og-home.jpg", "/assets/catmouse/og.jpg",
   "/assets/logo-512.png", "/.well-known/security.txt",
