@@ -1,6 +1,21 @@
-# Yildiz Digital web sitesi
+# Yildiz Digital
 
-Yildiz Digital'in kurumsal sitesi: https://yildizdigital.net
+**Mobile games, apps, animation and AI projects from Türkiye.** This repository holds the source of our website: https://yildizdigital.net
+
+**Türkiye'den mobil oyunlar, uygulamalar, animasyonlar ve yapay zekâ projeleri.** Bu depo web sitemizin kaynağıdır: https://yildizdigital.net/tr/
+
+| | |
+| --- | --- |
+| Our game · Oyunumuz | [CatMouse: Cat & Mouse Chase](https://yildizdigital.net/catmouse/) · [CatMouse: Kedi Fare Oyunu](https://yildizdigital.net/catmouse/tr/) |
+| Press kit · Basın kiti | [English](https://yildizdigital.net/press/) · [Türkçe](https://yildizdigital.net/tr/basin/) |
+| Videos · Videolar | [YouTube](https://www.youtube.com/@YildizDigital) · [TikTok](https://www.tiktok.com/@yildizdigital) · [Instagram](https://www.instagram.com/yildiz.digital/) |
+| Contact · İletişim | info@yildizdigital.net |
+
+© 2026 Yildiz Digital. All rights reserved. The texts, pictures and logos may only be used as described in the press kit. · Tüm hakları saklıdır. Metinler, görseller ve logolar yalnızca basın kitinde yazdığı gibi kullanılabilir.
+
+---
+
+# Teknik notlar
 
 Site [Astro](https://astro.build) ile kayıt dosyalarından üretilir. Kaynak dosyalar **kaynak** dalındadır. Bu dala yapılan her değişiklikte GitHub Actions siteyi üretir, kontrol eder ve hazır dosyaları **main** dalına koyar; GitHub Pages siteyi main dalından yayınlar. main dalı elle düzenlenmez.
 
@@ -19,7 +34,7 @@ CatMouse sayfaları (`public/catmouse/`) ve yasal metinler elle yazılmış eski
 ## Yeni bir şey eklemek
 
 - **Video:** `src/data/videos/` içine yeni bir JSON dosyası ekle (örnek: `catmouse-trailer-en.json`). Videolar sayfasına kendiliğinden gelir.
-- **Sosyal hesap:** `src/data/social/` içine dosya ekle. `"active": true` olunca sitede görünür. Purrtakal hesapları hazır ama `false`; hesaplar açılınca `true` yapılır.
+- **Sosyal hesap:** `src/data/social/` içine dosya ekle. `"active": true` olunca sitede görünür.
 - **Oyun veya uygulama:** `src/data/games/` veya `src/data/apps/` içine dosya ekle. Kendi sayfası yoksa `description` yazılır, site `/<kısa-ad>/` ve `/<kısa-ad>/tr/` sayfalarını kendisi üretir. İlk uygulama eklenince Uygulamalar menüsü kendiliğinden açılır.
 - **Proje:** `src/data/projects/` içine dosya ekle.
 - **Şu an üzerinde çalıştıklarımız:** ana sayfadaki bu bölüm `src/data/now/` dosyalarından gelir. Biten bir işin dosyası silinir ya da durumu değiştirilir.
