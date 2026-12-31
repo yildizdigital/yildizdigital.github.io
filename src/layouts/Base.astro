@@ -69,7 +69,7 @@ const graph = noindex ? null : pageGraph({ abs, lang, current, title, descriptio
         <nav aria-label={w.mobileMenu}>
           {menu.map(([key]) => (
             <a href={href(key, lang)} aria-current={current === key ? "page" : undefined}>
-              <span class="ico"><Icon name={key} /></span>
+              <span class="ico"><Icon name={key} size={26} /></span>
               <span class="label">{w.nav[key]}<small>{w.navHint[key]}</small></span>
               <Icon name="chevron" size={18} />
             </a>
